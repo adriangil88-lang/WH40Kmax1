@@ -1,29 +1,18 @@
 # Archivos de los mods de terreno que no se pudieron descargar
 
 Mods: LCT (3710681747), Crusade Map - Imperial Factory (3721517817), Crusade Map - Hive city walls (3735650908), Warhammer 40k Map Layouts (3758156363).
-URLs únicas nuevas (no subidas antes): 1677. Subidas: 1219 (904 en la primera pasada + 315 de api.battlemaster.online al permitir el host, índices desde 40000).
-**Sin poder descargar: 458**
+URLs únicas nuevas (no subidas antes): 1677. Subidas: 1235 (904 en la primera pasada + 315 de api.battlemaster.online al permitir el host, índices desde 40000).
+**Sin poder descargar: 442**
 
-Por tipo: MeshURL 100, AssetbundleURL 96, DiffuseURL 90, FaceURL 73, ImageURL 58, ColliderURL 30, NormalURL 5, AssetbundleSecondaryURL 4, SkyURL 2.
-Por motivo: 404 (ya no existe) 417, host bloqueado por el entorno 41.
-Hosts bloqueados: assets.battlemaster.online 15, www.dropbox.com 11, api.battlemaster.online 7, orig03.deviantart.net 2, orig14.deviantart.net 2, orig06.deviantart.net 1, orig09.deviantart.net 1, orig11.deviantart.net 1, chry.me 1.
+Por tipo: MeshURL 95, DiffuseURL 90, AssetbundleURL 85, FaceURL 73, ImageURL 58, ColliderURL 30, NormalURL 5, AssetbundleSecondaryURL 4, SkyURL 2.
+Por motivo: 404 (ya no existe) 417, host bloqueado por el entorno 25.
+Hosts bloqueados: www.dropbox.com 11, api.battlemaster.online 7, orig03.deviantart.net 2, orig14.deviantart.net 2, orig06.deviantart.net 1, orig09.deviantart.net 1, orig11.deviantart.net 1. Las 7 de api.battlemaster.online redirigen a battlemaster.online, que el entorno no permite.
 
 ## Lista (tipo | motivo | URL)
 - AssetbundleSecondaryURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1479948333016900141/C644B80C46B7019B83ACDC07B04312784194518B/
 - AssetbundleSecondaryURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/773990320255769959/11430B4C07F7DC4A7D024E9213F0D39AD1F2A531/
 - AssetbundleSecondaryURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/773990320255774681/090AB22B5DCAF3D88D0F7A74FD104AFEB659EB18/
 - AssetbundleSecondaryURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/870741796651742538/E98A1188D173EA62F73BECBB6B631B495FE20942/
-- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-01-shortline-rugged.unity3d
-- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-01-shortline-smooth.unity3d
-- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-02-smallrect-rugged.unity3d
-- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-02-smallrect-smooth.unity3d
-- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-03-longline-rugged.unity3d
-- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-03-longline-smooth.unity3d
-- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-04-bigrect-rugged.unity3d
-- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-04-bigrect-smooth.unity3d
-- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-05-triangle-rugged.unity3d
-- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-05-triangle-smooth.unity3d
-- AssetbundleURL | host bloqueado por el entorno | https://chry.me/tts/misc/new_blackhole_test.unity3d
 - AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1005935654632231845/531B71A7CC71592C68903D7E8130AB7F09764F6C/
 - AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1019448453672427078/97DE59BCB24B902F2CF70D82B1590486FEDD649A/
 - AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1030707799276646086/7744554880BC7420DE85A2ED1DA4864BF638AA1B/
@@ -360,11 +349,6 @@ Hosts bloqueados: assets.battlemaster.online 15, www.dropbox.com 11, api.battlem
 - ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/9633452287099972292/3E3D05BD43C3614171D5B04A7F840BD1EABC5C08/
 - ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/9858426759466265784/7F1CFB05FDD791B9D189B298AF6E93D879A5670E/
 - ImageURL | host bloqueado por el entorno | https://www.dropbox.com/s/1dd33bhvy2eccsf/7E5_Rubble1_JVG.png?dl=1
-- MeshURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/v1/battlemaster-rugged-01-shortline-5mm-border.obj
-- MeshURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/v1/battlemaster-rugged-02-smallrect-5mm-border.obj
-- MeshURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/v1/battlemaster-rugged-03-longline-5mm-border.obj
-- MeshURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/v1/battlemaster-rugged-04-bigrect-5mm-border.obj
-- MeshURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/v1/battlemaster-rugged-05-triangle-5mm-border.obj
 - MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1018320153794844071/255C263EB67F7897A5FB1DA8915A12F377127FF7/
 - MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1018320153794875680/72B56F5D83FFEABB1136496A318EDD9FB6615E07/
 - MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1018320153794919619/1FAB190591268686CE81F3FD2DD32495B42D089E/

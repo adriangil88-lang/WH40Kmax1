@@ -7,3 +7,5 @@
 
 ## Mods de terreno: archivos de api.battlemaster.online
 40 archivos en `x/`, índices desde 40000, listados en `index_mods_battlemaster.json`.
+
+(+2 de assets.battlemaster.online / chry.me, índices desde 41000, en el mismo índice.)

@@ -238,5 +238,17 @@
 "bytes": 182714,
 "fmt": "webp",
 "tipo": "FaceURL"
+},
+"41008": {
+"url": "https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-01-shortline-smooth.unity3d",
+"bytes": 82596,
+"fmt": "unity3d",
+"tipo": "AssetbundleURL"
+},
+"41016": {
+"url": "https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-05-triangle-smooth.unity3d",
+"bytes": 149349,
+"fmt": "unity3d",
+"tipo": "AssetbundleURL"
 }
 }
