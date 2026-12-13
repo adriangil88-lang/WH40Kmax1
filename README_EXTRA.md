@@ -1,3 +1,3 @@
 
 ## Reintento
-226 extras más (índices desde 20000) están en `x/` de este repo, listados en `index_extra_reintento.json`. Lo que sigue sin bajar (4424) está en [OMITIDOS_EXTRAS.md](OMITIDOS_EXTRAS.md).
+226 extras más (índices desde 20000) están en `x/` de este repo, listados en `index_extra_reintento.json`. Lo que sigue sin bajar (4420) está en [OMITIDOS_EXTRAS.md](OMITIDOS_EXTRAS.md).

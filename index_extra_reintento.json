@@ -1838,5 +1838,37 @@
 "parts": 0,
 "tipo": "MeshURL",
 "fetched_from": "https://pastebin.com/raw/ztwyukDu"
+},
+"22000": {
+"url": "https://gist.githubusercontent.com/anonymous/5bc6e9b396e482b839432672f8776b13/raw/cd231205bd6ccdb045dc7b2e1885156b502a8df7/gistfile1.txt",
+"bytes": 168814,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://gist.githubusercontent.com/anonymous/5bc6e9b396e482b839432672f8776b13/raw/cd231205bd6ccdb045dc7b2e1885156b502a8df7/gistfile1.txt"
+},
+"22001": {
+"url": "https://imgur.com/B9RA6mY.jpeg",
+"bytes": 85524,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://i.imgur.com/B9RA6mY.jpeg"
+},
+"22002": {
+"url": "https://imgur.com/eXmkyEe.jpeg",
+"bytes": 447301,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://i.imgur.com/eXmkyEe.jpeg"
+},
+"22003": {
+"url": "https://imgur.com/foMysG8.jpeg",
+"bytes": 84704,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://i.imgur.com/foMysG8.jpeg"
 }
 }

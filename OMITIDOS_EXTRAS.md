@@ -1,11 +1,11 @@
 # Extras que no se pudieron descargar
 
 Fuente: mod ForceOrg (Workshop 3753014527). Total de URLs únicas de extras: 16103.
-- Descargadas y subidas: 11679 (11449 en la primera pasada + 226 reintentadas con GET; estas últimas respondían sin Content-Length y están en `x/` con índices desde 20000).
-- **Sin poder descargar: 4424**
+- Descargadas y subidas: 11683 (11449 en la primera pasada + 226 reintentadas con GET; estas últimas respondían sin Content-Length y están en `x/` con índices desde 20000).
+- **Sin poder descargar: 4420**
 
-Por tipo: MeshURL 2474, AssetbundleURL 1762, ImageURL 59, ColliderURL 57, BackURL 19, FaceURL 19, DiffuseURL 18, AssetbundleSecondaryURL 16.
-Por motivo: 404 (ya no existe en el CDN) 4409, host bloqueado por el entorno 15.
+Por tipo: MeshURL 2473, AssetbundleURL 1762, ColliderURL 57, ImageURL 56, BackURL 19, FaceURL 19, DiffuseURL 18, AssetbundleSecondaryURL 16.
+Por motivo: 404 (ya no existe en el CDN) 4409, host bloqueado por el entorno 11.
 
 ## Lista (tipo | motivo | URL)
 - AssetbundleSecondaryURL | 404 (ya no existe en el CDN) | https://steamusercontent-a.akamaihd.net/ugc/1005933752181455278/DE7246E76B73DEEB792086BEF2ADD3C785F5A249/
@@ -1899,9 +1899,6 @@ Por motivo: 404 (ya no existe en el CDN) 4409, host bloqueado por el entorno 15.
 - FaceURL | 404 (ya no existe en el CDN) | https://raw.githubusercontent.com/ScooloV/tts_datasheets/main/754/Votann/br\u00f4khyr_thunderkyn-front.png
 - FaceURL | 404 (ya no existe en el CDN) | https://raw.githubusercontent.com/ScooloV/tts_datasheets/main/754/Votann/k\u00e2hl-front.png
 - FaceURL | 404 (ya no existe en el CDN) | https://raw.githubusercontent.com/ScooloV/tts_datasheets/main/754/World Eaters/kh\u00e2rn_the_betrayer-front.png
-- ImageURL | host bloqueado por el entorno | https://imgur.com/B9RA6mY.jpeg
-- ImageURL | host bloqueado por el entorno | https://imgur.com/eXmkyEe.jpeg
-- ImageURL | host bloqueado por el entorno | https://imgur.com/foMysG8.jpeg
 - ImageURL | 404 (ya no existe en el CDN) | https://steamusercontent-a.akamaihd.net/ugc/10020136457838813062/960CF7120712E5768335F62E9A8C7BEBAF39A41F/
 - ImageURL | 404 (ya no existe en el CDN) | https://steamusercontent-a.akamaihd.net/ugc/10092405719995728275/BD746194C270784E075E1243E4C041EFC24A1F1F/
 - ImageURL | 404 (ya no existe en el CDN) | https://steamusercontent-a.akamaihd.net/ugc/10276404612571158186/0763BD6A8B4E4B420B0524211D2C949F7AEAD004/
@@ -1958,7 +1955,6 @@ Por motivo: 404 (ya no existe en el CDN) 4409, host bloqueado por el entorno 15.
 - ImageURL | 404 (ya no existe en el CDN) | https://steamusercontent-a.akamaihd.net/ugc/9487891186001409166/5C6F317F1C1B600372E8E690136AEDE15AD461DC/
 - ImageURL | 404 (ya no existe en el CDN) | https://steamusercontent-a.akamaihd.net/ugc/9773873455776140481/8E07341EF7AE56B26468EF2D468239C57E388B3F/
 - ImageURL | host bloqueado por el entorno | https://www.dropbox.com/s/rr5zyl0d2oyhi2b/Necron%20Dice.png?dl=1
-- MeshURL | host bloqueado por el entorno | https://gist.githubusercontent.com/anonymous/5bc6e9b396e482b839432672f8776b13/raw/cd231205bd6ccdb045dc7b2e1885156b502a8df7/gistfile1.txt
 - MeshURL | 404 (ya no existe en el CDN) | https://steamusercontent-a.akamaihd.net/ugc/1000305987938099256/D2FD2051608A7C054E4483F433D3BDFECE8DE864/
 - MeshURL | 404 (ya no existe en el CDN) | https://steamusercontent-a.akamaihd.net/ugc/1000305987938100310/3ABB0B4F39C7474E625E7602B6D82C62A72D4BAE/
 - MeshURL | 404 (ya no existe en el CDN) | https://steamusercontent-a.akamaihd.net/ugc/1000305987938100659/A62FF32C1C0E65124B98A6333311DB65156F6E2C/
@@ -4434,3 +4430,4 @@ Por motivo: 404 (ya no existe en el CDN) 4409, host bloqueado por el entorno 15.
 - MeshURL | host bloqueado por el entorno | https://www.dropbox.com/s/nzbcnhpcap0ulvm/DreadPC-Missile.obj?dl=1
 
 Nota: 4 extras de pastebin.com se recuperaron después (índices desde 21000 en `x/`, ver `index_extra_reintento.json`).
+Nota: otras 4 extras (1 de gist.githubusercontent.com y 3 de imgur, esta vez por i.imgur.com) se recuperaron después: índices desde 22000 en `x/`, ver `index_extra_reintento.json`.
