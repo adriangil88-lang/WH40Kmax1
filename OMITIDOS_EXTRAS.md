@@ -1,8 +1,8 @@
 # Extras que no se pudieron descargar
 
 Fuente: mod ForceOrg (Workshop 3753014527). Total de URLs únicas de extras: 16103.
-- Descargadas y subidas: 11675 (11449 en la primera pasada + 226 reintentadas con GET; estas últimas respondían sin Content-Length y están en `x/` con índices desde 20000).
-- **Sin poder descargar: 4428**
+- Descargadas y subidas: 11679 (11449 en la primera pasada + 226 reintentadas con GET; estas últimas respondían sin Content-Length y están en `x/` con índices desde 20000).
+- **Sin poder descargar: 4424**
 
 Por tipo: MeshURL 2475, AssetbundleURL 1762, ColliderURL 60, ImageURL 59, BackURL 19, FaceURL 19, DiffuseURL 18, AssetbundleSecondaryURL 16.
 Por motivo: 404 (ya no existe en el CDN) 4409, host bloqueado por el entorno 19.
@@ -1805,9 +1805,6 @@ Por motivo: 404 (ya no existe en el CDN) 4409, host bloqueado por el entorno 19.
 - BackURL | 404 (ya no existe en el CDN) | https://raw.githubusercontent.com/ScooloV/tts_datasheets/main/754/Votann/br\u00f4khyr_thunderkyn-back.png
 - BackURL | 404 (ya no existe en el CDN) | https://raw.githubusercontent.com/ScooloV/tts_datasheets/main/754/Votann/k\u00e2hl-back.png
 - BackURL | 404 (ya no existe en el CDN) | https://raw.githubusercontent.com/ScooloV/tts_datasheets/main/754/World Eaters/kh\u00e2rn_the_betrayer-back.png
-- ColliderURL | host bloqueado por el entorno | http://pastebin.com/raw/KAeNs1LY
-- ColliderURL | host bloqueado por el entorno | http://pastebin.com/raw/ahfaXzUd
-- ColliderURL | host bloqueado por el entorno | https://pastebin.com/raw/f8aVy1v5
 - ColliderURL | 404 (ya no existe en el CDN) | https://steamusercontent-a.akamaihd.net/ugc/1018320153795108119/89E7761F52B8123462B5ABF8199E6F55D84B4837/
 - ColliderURL | 404 (ya no existe en el CDN) | https://steamusercontent-a.akamaihd.net/ugc/12892068112689992777/C146077CAA8352AC16FD54942898CD6C4AC9EB19/
 - ColliderURL | 404 (ya no existe en el CDN) | https://steamusercontent-a.akamaihd.net/ugc/1304305395125100985/755EEF7CE6ABBF5D523C46A6EFAE8CD0C8943131/
@@ -1962,7 +1959,6 @@ Por motivo: 404 (ya no existe en el CDN) 4409, host bloqueado por el entorno 19.
 - ImageURL | 404 (ya no existe en el CDN) | https://steamusercontent-a.akamaihd.net/ugc/9773873455776140481/8E07341EF7AE56B26468EF2D468239C57E388B3F/
 - ImageURL | host bloqueado por el entorno | https://www.dropbox.com/s/rr5zyl0d2oyhi2b/Necron%20Dice.png?dl=1
 - MeshURL | host bloqueado por el entorno | https://gist.githubusercontent.com/anonymous/5bc6e9b396e482b839432672f8776b13/raw/cd231205bd6ccdb045dc7b2e1885156b502a8df7/gistfile1.txt
-- MeshURL | host bloqueado por el entorno | https://pastebin.com/raw/ztwyukDu
 - MeshURL | 404 (ya no existe en el CDN) | https://steamusercontent-a.akamaihd.net/ugc/1000305987938099256/D2FD2051608A7C054E4483F433D3BDFECE8DE864/
 - MeshURL | 404 (ya no existe en el CDN) | https://steamusercontent-a.akamaihd.net/ugc/1000305987938100310/3ABB0B4F39C7474E625E7602B6D82C62A72D4BAE/
 - MeshURL | 404 (ya no existe en el CDN) | https://steamusercontent-a.akamaihd.net/ugc/1000305987938100659/A62FF32C1C0E65124B98A6333311DB65156F6E2C/
@@ -4436,3 +4432,5 @@ Por motivo: 404 (ya no existe en el CDN) 4409, host bloqueado por el entorno 19.
 - MeshURL | host bloqueado por el entorno | https://www.dropbox.com/s/jnbtfo5eo47w0c1/DreadMM-Fist.obj?dl=1
 - MeshURL | host bloqueado por el entorno | https://www.dropbox.com/s/nh672446a05pkgh/DreadPC-Fist.obj?dl=1
 - MeshURL | host bloqueado por el entorno | https://www.dropbox.com/s/nzbcnhpcap0ulvm/DreadPC-Missile.obj?dl=1
+
+Nota: 4 extras de pastebin.com se recuperaron después (índices desde 21000 en `x/`, ver `index_extra_reintento.json`).

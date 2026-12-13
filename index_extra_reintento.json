@@ -1806,5 +1806,37 @@
 "parts": 0,
 "tipo": "MeshURL",
 "fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/985611310398283753/F27E431AA6330703630F6F3C11E12AB23475A563/"
+},
+"21000": {
+"url": "http://pastebin.com/raw/KAeNs1LY",
+"bytes": 14248,
+"fmt": "obj",
+"parts": 0,
+"tipo": "ColliderURL",
+"fetched_from": "https://pastebin.com/raw/KAeNs1LY"
+},
+"21001": {
+"url": "http://pastebin.com/raw/ahfaXzUd",
+"bytes": 14214,
+"fmt": "obj",
+"parts": 0,
+"tipo": "ColliderURL",
+"fetched_from": "https://pastebin.com/raw/ahfaXzUd"
+},
+"21006": {
+"url": "https://pastebin.com/raw/f8aVy1v5",
+"bytes": 2084,
+"fmt": "obj",
+"parts": 0,
+"tipo": "ColliderURL",
+"fetched_from": "https://pastebin.com/raw/f8aVy1v5"
+},
+"21007": {
+"url": "https://pastebin.com/raw/ztwyukDu",
+"bytes": 617596,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://pastebin.com/raw/ztwyukDu"
 }
 }
