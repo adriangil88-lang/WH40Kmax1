@@ -1,0 +1,632 @@
+{
+"10000": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/18352104791667077350/FB549771FEFB9920C0EB1EC326C9B535E2376F2B/",
+"bytes": 268175797,
+"fmt": "unity3d",
+"parts": 3,
+"tipo": "AssetbundleSecondaryURL"
+},
+"10001": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/10305580702089317162/A64B46C2E075CB3984472C5B05CE381119D4ED0E/",
+"bytes": 40196151,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleSecondaryURL"
+},
+"10002": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1875203396627251036/98108E7DAB3721D9CE58A1205FAF259A5C3FB5BE/",
+"bytes": 31160516,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10003": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/12115001698088664043/9E7979165CD22F90A7613D8A7B4494451134DD99/",
+"bytes": 30850273,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleSecondaryURL"
+},
+"10004": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1886464194310993476/275B249B8A13D03BB04846D3490C132BD156CD65/",
+"bytes": 30837947,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10005": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1886464194311005561/FDB633E3609638B4ED75584B664C969FBC20E432/",
+"bytes": 30726618,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10006": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1886463580254442030/D6E6FB104873B1DC85A1E5A7B9CE49477A5F5E38/",
+"bytes": 29765751,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10007": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/18287278887350027304/6A4AA34D51AB47DC4FFD7BE5EA1B1CE48AFDDB9E/",
+"bytes": 28881785,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10008": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/2003590144500347316/68C38C850D2C3E03B811DA1F15542DBB8650EDFD/",
+"bytes": 28132171,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10009": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/18198875981194118627/B33316523E81CD733972076043CD4F6E005B5490/",
+"bytes": 28079049,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10010": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/10466409810036952280/8E003CE6328B202D7AF0236F36ADB0318E042121/",
+"bytes": 28078113,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10011": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/17516437580608273609/816C5663D0CB6BE56BDF781A57DE544D48A2DA26/",
+"bytes": 27225271,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10012": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/13217947447185610301/4BA39E7D83504C334494934543AC7627139710CC/",
+"bytes": 27175323,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10013": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/9710432806750922987/EEFBFCCE8759F5EBB757D1C4794A04AF6FA5EC51/",
+"bytes": 26846338,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10014": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1731090870670041792/3820BF29B9912F1C807ED7FE9E10C083D2B92191/",
+"bytes": 26443819,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10015": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1886464194310992702/AA51CEF155101EF688855F387875D39755D06254/",
+"bytes": 25648131,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10016": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1011564987007387111/EE3800084C8B5D7CFCC903497B919F2B997BC331/",
+"bytes": 25299387,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleSecondaryURL"
+},
+"10017": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/18046027988306491139/85764BB566E416CA7CD21AFE16C9E5C89644E83D/",
+"bytes": 24936639,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10018": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1861688073986243006/92CE8187D38A2EF91D2F33994C215DE8842746E4/",
+"bytes": 24844260,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleSecondaryURL"
+},
+"10019": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/14198428090971318929/C35711E1EE75FAB10469D08575DA62E0C33CDB33/",
+"bytes": 24397397,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10020": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/17345930190718459313/367D185C1B263CCA472904B5B9D64328657641D9/",
+"bytes": 24078590,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10021": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/17466494263496588130/1D4FD2C6E88EE5D36D94B9AA33B451A5117F0BBA/",
+"bytes": 23794555,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10022": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/17006799400918351753/24C9FDAA7872CB14EB064E5C42599D976B02BE39/",
+"bytes": 23490552,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10023": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1808768375602150280/C68E05F58B32451812247F6A3D4C4BE20BB4E7BF/",
+"bytes": 23228080,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10024": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/9714116152629735500/5B79B329BBBF978E63908C01C286B2A80EDD3080/",
+"bytes": 22931196,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleSecondaryURL"
+},
+"10025": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/11538860090408914126/D45FFDD9676C38D717924E79D401F3E4F205D2B8/",
+"bytes": 22739647,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10026": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/12483795056168441864/28787A64BCF88C9EB953DF779F2D989040CDB812/",
+"bytes": 21237093,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10027": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1895470145534961888/67124BB949861F71B6106F858A6F179BC03FFE52/",
+"bytes": 20805181,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10028": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1895470145539905126/BCE814F2F016FA5FE3EAF0FFEE6F74C9C8BC40A0/",
+"bytes": 20386801,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10029": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/10432938715485446116/E6C738E3F9DA6C75CAD85ABCB8729F24B33507C0/",
+"bytes": 19801887,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleSecondaryURL"
+},
+"10030": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1895470145549822967/7DFAAEA460A082ECE8BE92FB17438B618855F737/",
+"bytes": 19777007,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10031": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/13514307847063358735/F431583F75B697EA01363B8069ED414CC5FD16E9/",
+"bytes": 19716775,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleSecondaryURL"
+},
+"10032": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/11549131062315473600/3331E25B3DFBAD948F318DD97A5A8DC395451D60/",
+"bytes": 19602783,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10033": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1731090870669814236/13D66F324B507B012135195284B2455DA613F849/",
+"bytes": 19233871,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10034": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/11079435872329152884/EE4D03907B887A4C7A94DC32D973EF0806375310/",
+"bytes": 19205418,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10035": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/9430408643998646770/B5C484AD5F965C6D6439FDAE2FD712425AF5FF35/",
+"bytes": 19204463,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10036": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/9649805504911056920/A282E0CEC728B4E65DBDC08B4FF05C97D6A69723/",
+"bytes": 19162530,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10037": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/18180207171623683110/54951E43B6E3F0EBC578B2E50524E00BEDB0D673/",
+"bytes": 19156163,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10038": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/14212572448846848619/0E011EB4EF6E8291D6920FAB8F21901AE95C2D52/",
+"bytes": 19124119,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10039": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/17209004177947945359/ED6972F2D464648222379766010B988359FF544A/",
+"bytes": 19053757,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10040": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/14480032058393016711/17EEFFAF09A733E0BA77A1E1A9F9001CC83553B6/",
+"bytes": 18957063,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10041": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/9557838193738231190/B6BC486ABC2C8634DCBD5CD4FDD3AE057C9BF25A/",
+"bytes": 18573550,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10042": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/11425021148240989188/649199D96CDD1274291A057433EFF07154CA3DC5/",
+"bytes": 18572256,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10043": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/10681072361519421299/A9ACA71D36DA02C66A7CEF55078DC9297DB1D8FE/",
+"bytes": 18513120,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10044": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/14048474164728197028/4B6E8534E59C8C99104B266A824B9D80E854FF1C/",
+"bytes": 18500757,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10045": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1879708815425559325/4045F96B1F510FA44D2D473DA151AFCE8F3988E3/",
+"bytes": 18492839,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10046": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/12332645237468588612/258A9E34A99B6A343973795CDB2EA1610DFA6B26/",
+"bytes": 18444054,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10047": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1895470145558520198/A5F59F41F6D4EB140FCCDF7BFC28B488EA4F152E/",
+"bytes": 18176934,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10048": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1895470145558518621/D17F049FA6E8FEBE2F2C18739E2EAFB52E01E2B1/",
+"bytes": 18166709,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10049": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1822291386889141975/E27CC0220616D8F8A05377ECC2EB5E86DC387DD6/",
+"bytes": 17976867,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10050": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1731090870665320567/87228DFFD67114FD54741CACCE774ED3F9E56913/",
+"bytes": 17904126,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10051": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1731090870670641012/C986EFCF627F7C8A9BEAE9EABB46CDA8835E1213/",
+"bytes": 17666580,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10052": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1731090870670637820/266CD7801D928BA1795448B0A3E8C2C3AA710492/",
+"bytes": 17665074,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10053": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1751311020616515655/DA27865148697C36596378476CA01FC8BA2F5FA5/",
+"bytes": 17638344,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10054": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1760325615697904626/F8E1C429A0CAF8D220878D4C63D197C3B3D089A9/",
+"bytes": 17583672,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10055": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1822291386889143340/FDB3216800651EA70FA240034150B5F92FEED076/",
+"bytes": 17536109,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10056": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1729919110690573696/28234ECE3CE11A8545F581B5D9961A763CE5789D/",
+"bytes": 17529055,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10057": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1822291207100830753/DEA9CFA37A1D943DE7FC0B62E48FED8656A1D641/",
+"bytes": 17452962,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10058": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1812145140778184023/B45F713FE57BEC92ABCA3254C82BCEA40D0C56D8/",
+"bytes": 17399874,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10059": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/778485010167373933/7D6E9E2524508A81D8512EA511D478DE11F94301/",
+"bytes": 17375775,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10060": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/2049739992188457285/F4150D150F9C2C1405BA6D3C17A903D0B7D9127C/",
+"bytes": 17204031,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10061": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/17462941666744070127/FDE5E5BB216EE80257439C615D0CDBF5161C95A6/",
+"bytes": 17092256,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleSecondaryURL"
+},
+"10062": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/2030599062735578871/67A8534C3AAF88A908497FA58D2FA0EDAA7CC4EF/",
+"bytes": 17057841,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10063": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/15412704483754622784/605840ABA2DD453A4B27448DF74E19ACEF42608B/",
+"bytes": 16776736,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10064": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/9783074539180528749/48C4E61D25EDB7EAFA4DDFB9AD04DCBEC0C738ED/",
+"bytes": 16766950,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10065": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/15994349709894622220/1F51D99C1D0594A012ED74E9F1456328171C6763/",
+"bytes": 16713520,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10066": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/9589194478559143357/0323564C2B201B3DA2983D2674E36964C8FD5D82/",
+"bytes": 16680941,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10067": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1783965958214436981/C68C6332F9710E0632E04644109E598F9B5C5C28/",
+"bytes": 16662281,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10068": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1822291386889145391/BAD47EDD6A7FEB08EC875D4E88EB60B8CC92D714/",
+"bytes": 16610130,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10069": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/10688382937687166362/E1B20413A5239EBD27D77E03B651B02B24DAA561/",
+"bytes": 16569218,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10070": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1818889560065084240/C8D9CAE7365A99D2CA33C83B1E5134EECB056C13/",
+"bytes": 16505468,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10071": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1818889560065096287/1764AE068AC5635DB01E37DC5B5F59738EBA99FE/",
+"bytes": 16419153,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10072": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/9797162849887655369/258603DC14A12DE6683268EA44C6EE2668D8B065/",
+"bytes": 16308073,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10073": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/779609027851906120/5E74051D66EE67393BF0CA584FE83486396A0AC8/",
+"bytes": 16170226,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10074": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/779609027851907166/F10CAADAB1372E5F4DFCC6ED7ADCCBBBCD65FACD/",
+"bytes": 16147092,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10075": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1769328768774638398/82EFE348805F0349BCF9ACF30F85BFBC48CC05BA/",
+"bytes": 16139222,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10076": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1841431206445651689/610F2CF83856734C8D7D4BC88C6DCC4B2EEBE6E8/",
+"bytes": 16117016,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10077": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/17728374664141345386/A6EC5619277810B0DE1F37B87B28020FA5E9D573/",
+"bytes": 16037050,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10078": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/18041098493582958254/221F1E3FDAA0DB3FB0FD1718D884C0F8CDF631BF/",
+"bytes": 16033925,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10079": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1812144673655553213/8F84946C8E07AA725DACD69343737E0BA8507BD9/",
+"bytes": 15971068,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10080": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1812144673655554620/72E9E2AB01EB2281AF6A2A21C2B731C5ECCD2445/",
+"bytes": 15970968,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10081": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1812144673655556712/CEB2F12543A00E1849FCB9A75B48288087086CD1/",
+"bytes": 15970263,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10082": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1886464004462365661/7D1574A7F6C6B69C1C18361DD61C8924D2D4D68E/",
+"bytes": 15858231,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10083": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1822291207100819440/CC08F1642EEF94A3C1D28D5AE6AA676DFABDE98E/",
+"bytes": 15857872,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10084": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/2111681609773857072/7EE41ED3735D06ECD8BD4BB4E9ACBF1793CD83AB/",
+"bytes": 15798273,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10085": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/16948108021482958102/BFD63F29BE2C0E8C3CD41657C87C1A558AA7255E/",
+"bytes": 15744767,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10086": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1474318260154634464/5E9A01469F2CC1AF6E62B4DBFB8E06DE2E85E1DB/",
+"bytes": 15688290,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10087": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1875203396629832878/A4BB0FD77B39E06D8F1622DC07063F8179DC1C64/",
+"bytes": 15604496,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10088": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/12167402364696201862/1FF7BAB88BB03877378841A6229FEA169E190C64/",
+"bytes": 15596477,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+},
+"10089": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/15174851850499529618/4E94516667EB010BC50193AB731794722686B1A8/",
+"bytes": 15486736,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL"
+}
+}
