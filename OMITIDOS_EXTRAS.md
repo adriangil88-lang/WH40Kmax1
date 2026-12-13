@@ -4,8 +4,8 @@ Fuente: mod ForceOrg (Workshop 3753014527). Total de URLs únicas de extras: 161
 - Descargadas y subidas: 11679 (11449 en la primera pasada + 226 reintentadas con GET; estas últimas respondían sin Content-Length y están en `x/` con índices desde 20000).
 - **Sin poder descargar: 4424**
 
-Por tipo: MeshURL 2475, AssetbundleURL 1762, ColliderURL 60, ImageURL 59, BackURL 19, FaceURL 19, DiffuseURL 18, AssetbundleSecondaryURL 16.
-Por motivo: 404 (ya no existe en el CDN) 4409, host bloqueado por el entorno 19.
+Por tipo: MeshURL 2474, AssetbundleURL 1762, ImageURL 59, ColliderURL 57, BackURL 19, FaceURL 19, DiffuseURL 18, AssetbundleSecondaryURL 16.
+Por motivo: 404 (ya no existe en el CDN) 4409, host bloqueado por el entorno 15.
 
 ## Lista (tipo | motivo | URL)
 - AssetbundleSecondaryURL | 404 (ya no existe en el CDN) | https://steamusercontent-a.akamaihd.net/ugc/1005933752181455278/DE7246E76B73DEEB792086BEF2ADD3C785F5A249/
