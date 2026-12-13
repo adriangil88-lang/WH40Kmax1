@@ -2,16 +2,9 @@
 
 Fuente: solo el mod ForceOrg (Workshop 3753014527); los mapas de otros mods se perdieron y no se incluyen.
 
-De las 748 URLs que no se pudieron medir al principio, **725 se recuperaron** (hosts alternativos: cdn.steamusercontent.com, imgur, dropbox, etc.) y están en este repo como `t/5804…` (índices en `index.json`).
+De las 748 URLs que no se pudieron medir al principio, **732 se recuperaron** (hosts alternativos: cdn.steamusercontent.com, imgur, dropbox, etc.) y están en este repo como `t/5804…` (índices en `index.json`).
 
-## Siguen sin poder descargarse (23)
-- http://i.imgur.com/HAiUKla.jpg
-- http://i.imgur.com/IJq4Om9.jpg
-- http://i.imgur.com/Mjla4AT.jpg
-- http://i.imgur.com/Rake89k.jpg
-- http://i.imgur.com/d851wof.jpg
-- http://i.imgur.com/j42CP10.jpg
-- http://i.imgur.com/vMw9gzU.jpg
+## Siguen sin poder descargarse (16)
 - http://orig00.deviantart.net/acd2/f/2017/110/a/f/concrane2_by_itchydani3l-db6k7jo.jpg
 - https://s23.postimg.cc/rs24ca9yh/toolbox.png
 - https://steamusercontent-a.akamaihd.net/ugc/10556315137093862644/03E61BF6E62C0665FB7E2E1D0B25A527528F224A/
@@ -28,3 +21,5 @@ De las 748 URLs que no se pudieron medir al principio, **725 se recuperaron** (h
 - https://steamusercontent-a.akamaihd.net/ugc/41194808183768338/75E3D389DC60D40DABBC106E044F8F47EFFEA177/
 - https://steamusercontent-a.akamaihd.net/ugc/41198075118463681/3C86A1B28B983C48625E839C3DF6527B65A97939/
 - https://steamusercontent-a.akamaihd.net/ugc/787504189454183321/FB3F667566CBE0F10C3875AD9E7BD07CE1253541/
+
+Motivo: las 14 de Steam dan 404 en `steamusercontent-a.akamaihd.net`; la de DeviantArt redirige a `wixmp.com` y la de postimg a `i.postimg.cc`, hosts que el entorno no permitía.
