@@ -4,3 +4,6 @@
 
 ## Mods de terreno (LCT, Crusade Map Imperial Factory / Hive city walls, Map Layouts)
 96 de 96 archivos de este lote en `x/`, índices desde 30000, listados en `index_mods_terreno.json`. Fallos de descarga: 0.
+
+## Mods de terreno: archivos de api.battlemaster.online
+40 archivos en `x/`, índices desde 40000, listados en `index_mods_battlemaster.json`.

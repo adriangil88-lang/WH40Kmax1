@@ -1,0 +1,242 @@
+{
+"40014": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-033922b5-6a26-4dda-853d-b0ae5ef18612/tts-card-face?themeId=tts-theme-0c82349e-6c8d-4ef6-95ba-4ee3c2d6a5a5&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 139062,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40022": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-06b95dbd-1397-4fc9-8baa-e6a31e52c8ba/tts-card-face?themeId=tts-theme-190bfe5c-c240-495d-bd21-59c55b67c2ec&themeOwner=0e35ba8f-5b19-4ec0-a9b6-1713c14a9bc1",
+"bytes": 214616,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40030": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-0a0f4d93-d459-48dc-80c0-a0f29f57095f/tts-card-face?themeId=tts-theme-2fb37bb5-7648-4b3a-8f9b-bf70326ce8e6&themeOwner=edfba781-63e0-4793-a989-edf9fc4db5b4",
+"bytes": 121138,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40038": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-0f5929ef-8fe8-4c1d-9bdc-068c836d9234/tts-card-face?themeId=tts-theme-6bec677d-1eb3-43e5-bb55-bc2f5f4d2b8b&themeOwner=0e35ba8f-5b19-4ec0-a9b6-1713c14a9bc1",
+"bytes": 182274,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40046": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-1329605d-068b-40da-85dc-926705447940/tts-card-face?themeId=tts-theme-7b9218bb-b614-4225-9789-570836525e6a&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 178402,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40054": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-138c87bc-3005-40c4-963d-0fe3df391b75/tts-card-face?themeId=tts-theme-cb268f52-7649-4bb9-8b09-86d7547e5b41&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 177450,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40062": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-1ac3966f-8490-4c43-83c5-9fedeef94d98/tts-card-face?themeId=tts-theme-grimdark-calibrated-v1&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 147698,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40070": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-219118c2-3f99-4df9-b686-999f8f73970e/tts-card-face?themeId=tts-theme-0c82349e-6c8d-4ef6-95ba-4ee3c2d6a5a5&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 132854,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40078": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-25bcf50a-ab11-4b8a-8620-8e43484a64b2/tts-card-face?themeId=tts-theme-190bfe5c-c240-495d-bd21-59c55b67c2ec&themeOwner=0e35ba8f-5b19-4ec0-a9b6-1713c14a9bc1",
+"bytes": 231940,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40086": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-3083456f-099d-4298-bd48-912ad9d30ba6/tts-card-face?themeId=tts-theme-2fb37bb5-7648-4b3a-8f9b-bf70326ce8e6&themeOwner=edfba781-63e0-4793-a989-edf9fc4db5b4",
+"bytes": 119250,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40094": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-33945625-635d-4daf-87aa-8cc3334cd395/tts-card-face?themeId=tts-theme-6bec677d-1eb3-43e5-bb55-bc2f5f4d2b8b&themeOwner=0e35ba8f-5b19-4ec0-a9b6-1713c14a9bc1",
+"bytes": 166078,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40102": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-430a7b03-1ad3-48b3-8322-dd5610ed8595/tts-card-face?themeId=tts-theme-7b9218bb-b614-4225-9789-570836525e6a&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 179324,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40110": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-43dc33cf-49d5-44a9-951c-e4f29a24bf2a/tts-card-face?themeId=tts-theme-cb268f52-7649-4bb9-8b09-86d7547e5b41&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 181816,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40118": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-441292ae-6d78-4d57-aff0-21163d82805f/tts-card-face?themeId=tts-theme-grimdark-calibrated-v1&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 132742,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40126": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-523f6c3a-7eb9-4365-9603-4c31ac670d1a/tts-card-face?themeId=tts-theme-0c82349e-6c8d-4ef6-95ba-4ee3c2d6a5a5&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 121848,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40134": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-5614e7f9-27a8-4cee-9e24-da487f2e973b/tts-card-face?themeId=tts-theme-190bfe5c-c240-495d-bd21-59c55b67c2ec&themeOwner=0e35ba8f-5b19-4ec0-a9b6-1713c14a9bc1",
+"bytes": 241730,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40142": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-59efa6db-debe-482d-8897-891c70675539/tts-card-face?themeId=tts-theme-2fb37bb5-7648-4b3a-8f9b-bf70326ce8e6&themeOwner=edfba781-63e0-4793-a989-edf9fc4db5b4",
+"bytes": 127152,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40150": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-5b546aa7-2aa0-4c5a-ac4b-cff49542007b/tts-card-face?themeId=tts-theme-6bec677d-1eb3-43e5-bb55-bc2f5f4d2b8b&themeOwner=0e35ba8f-5b19-4ec0-a9b6-1713c14a9bc1",
+"bytes": 169234,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40158": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-60ec7ff5-daf0-458a-b57e-ee69a1724d27/tts-card-face?themeId=tts-theme-7b9218bb-b614-4225-9789-570836525e6a&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 169262,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40166": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-61f147e4-2597-4e32-bb5c-217c85e944b8/tts-card-face?themeId=tts-theme-cb268f52-7649-4bb9-8b09-86d7547e5b41&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 156614,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40174": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-667a701a-a4d7-477f-abcc-a95356c8416c/tts-card-face?themeId=tts-theme-grimdark-calibrated-v1&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 126734,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40182": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-74ce766e-488c-41e3-b01e-abe58e78d718/tts-card-face?themeId=tts-theme-0c82349e-6c8d-4ef6-95ba-4ee3c2d6a5a5&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 143488,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40190": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-74f0ee40-6313-4a3a-ad2b-60514bb91d2e/tts-card-face?themeId=tts-theme-190bfe5c-c240-495d-bd21-59c55b67c2ec&themeOwner=0e35ba8f-5b19-4ec0-a9b6-1713c14a9bc1",
+"bytes": 243824,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40198": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-857570c7-b155-40e9-8f89-d83cdf8e18e2/tts-card-face?themeId=tts-theme-2fb37bb5-7648-4b3a-8f9b-bf70326ce8e6&themeOwner=edfba781-63e0-4793-a989-edf9fc4db5b4",
+"bytes": 144630,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40206": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-887dc3be-1c0a-4cf7-b1c3-b539fb5fd2d0/tts-card-face?themeId=tts-theme-6bec677d-1eb3-43e5-bb55-bc2f5f4d2b8b&themeOwner=0e35ba8f-5b19-4ec0-a9b6-1713c14a9bc1",
+"bytes": 183438,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40214": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-8df54370-0b62-436f-a3a0-cf1536cdb0fe/tts-card-face?themeId=tts-theme-7b9218bb-b614-4225-9789-570836525e6a&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 170856,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40222": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-9b3e700e-85da-465b-8c3e-70828ff13687/tts-card-face?themeId=tts-theme-cb268f52-7649-4bb9-8b09-86d7547e5b41&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 199780,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40230": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-ae4cd141-a35a-44a6-8240-8828af1cfba5/tts-card-face?themeId=tts-theme-grimdark-calibrated-v1&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 147854,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40238": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-b68c7797-71fa-436a-9984-8b8997ab31bd/tts-card-face?themeId=tts-theme-0c82349e-6c8d-4ef6-95ba-4ee3c2d6a5a5&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 148284,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40246": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-b907f293-0c56-4589-9a22-7d7583379c2a/tts-card-face?themeId=tts-theme-190bfe5c-c240-495d-bd21-59c55b67c2ec&themeOwner=0e35ba8f-5b19-4ec0-a9b6-1713c14a9bc1",
+"bytes": 243766,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40254": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-c2d773ba-6fbb-4310-ac3e-6d2fa561ae08/tts-card-face?themeId=tts-theme-2fb37bb5-7648-4b3a-8f9b-bf70326ce8e6&themeOwner=edfba781-63e0-4793-a989-edf9fc4db5b4",
+"bytes": 145362,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40262": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-cc6c1e51-b260-4eb0-a757-a5acdb22acce/tts-card-face?themeId=tts-theme-6bec677d-1eb3-43e5-bb55-bc2f5f4d2b8b&themeOwner=0e35ba8f-5b19-4ec0-a9b6-1713c14a9bc1",
+"bytes": 175020,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40270": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-cf57062a-82d2-4975-a138-cecf5900a7ed/tts-card-face?themeId=tts-theme-7b9218bb-b614-4225-9789-570836525e6a&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 182508,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40278": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-d1c49d2e-61ee-4969-8441-ac36f263196e/tts-card-face?themeId=tts-theme-cb268f52-7649-4bb9-8b09-86d7547e5b41&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 184922,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40286": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-d77dbe1a-6194-40fe-86a4-777a0a7a6daa/tts-card-face?themeId=tts-theme-grimdark-calibrated-v1&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 131228,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40294": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-da76d868-2c61-4d0d-95ff-8ce3bdf04cc8/tts-card-face?themeId=tts-theme-0c82349e-6c8d-4ef6-95ba-4ee3c2d6a5a5&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 134058,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40302": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-e4bb145b-c71e-4d45-8ea2-2847ef00e7f7/tts-card-face?themeId=tts-theme-190bfe5c-c240-495d-bd21-59c55b67c2ec&themeOwner=0e35ba8f-5b19-4ec0-a9b6-1713c14a9bc1",
+"bytes": 236680,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40310": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-ea757911-8050-4d34-b01c-cc0638b2dd24/tts-card-face?themeId=tts-theme-2fb37bb5-7648-4b3a-8f9b-bf70326ce8e6&themeOwner=edfba781-63e0-4793-a989-edf9fc4db5b4",
+"bytes": 149466,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40318": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-f794f26c-ea51-4dd7-b721-4f4a791b5ac1/tts-card-face?themeId=tts-theme-6bec677d-1eb3-43e5-bb55-bc2f5f4d2b8b&themeOwner=0e35ba8f-5b19-4ec0-a9b6-1713c14a9bc1",
+"bytes": 151120,
+"fmt": "webp",
+"tipo": "FaceURL"
+},
+"40326": {
+"url": "https://api.battlemaster.online/v1/public/community-assets/layout/8a72d680-3166-44e1-aa3c-2f7264f92202/terrain-fa965caf-9a8f-48dd-95b7-2dbb76f47690/tts-card-face?themeId=tts-theme-7b9218bb-b614-4225-9789-570836525e6a&themeOwner=8a72d680-3166-44e1-aa3c-2f7264f92202",
+"bytes": 182714,
+"fmt": "webp",
+"tipo": "FaceURL"
+}
+}

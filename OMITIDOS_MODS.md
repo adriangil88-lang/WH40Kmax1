@@ -1,0 +1,469 @@
+# Archivos de los mods de terreno que no se pudieron descargar
+
+Mods: LCT (3710681747), Crusade Map - Imperial Factory (3721517817), Crusade Map - Hive city walls (3735650908), Warhammer 40k Map Layouts (3758156363).
+URLs únicas nuevas (no subidas antes): 1677. Subidas: 1219 (904 en la primera pasada + 315 de api.battlemaster.online al permitir el host, índices desde 40000).
+**Sin poder descargar: 458**
+
+Por tipo: MeshURL 100, AssetbundleURL 96, DiffuseURL 90, FaceURL 73, ImageURL 58, ColliderURL 30, NormalURL 5, AssetbundleSecondaryURL 4, SkyURL 2.
+Por motivo: 404 (ya no existe) 417, host bloqueado por el entorno 41.
+Hosts bloqueados: assets.battlemaster.online 15, www.dropbox.com 11, api.battlemaster.online 7, orig03.deviantart.net 2, orig14.deviantart.net 2, orig06.deviantart.net 1, orig09.deviantart.net 1, orig11.deviantart.net 1, chry.me 1.
+
+## Lista (tipo | motivo | URL)
+- AssetbundleSecondaryURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1479948333016900141/C644B80C46B7019B83ACDC07B04312784194518B/
+- AssetbundleSecondaryURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/773990320255769959/11430B4C07F7DC4A7D024E9213F0D39AD1F2A531/
+- AssetbundleSecondaryURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/773990320255774681/090AB22B5DCAF3D88D0F7A74FD104AFEB659EB18/
+- AssetbundleSecondaryURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/870741796651742538/E98A1188D173EA62F73BECBB6B631B495FE20942/
+- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-01-shortline-rugged.unity3d
+- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-01-shortline-smooth.unity3d
+- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-02-smallrect-rugged.unity3d
+- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-02-smallrect-smooth.unity3d
+- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-03-longline-rugged.unity3d
+- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-03-longline-smooth.unity3d
+- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-04-bigrect-rugged.unity3d
+- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-04-bigrect-smooth.unity3d
+- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-05-triangle-rugged.unity3d
+- AssetbundleURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-05-triangle-smooth.unity3d
+- AssetbundleURL | host bloqueado por el entorno | https://chry.me/tts/misc/new_blackhole_test.unity3d
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1005935654632231845/531B71A7CC71592C68903D7E8130AB7F09764F6C/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1019448453672427078/97DE59BCB24B902F2CF70D82B1590486FEDD649A/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1030707799276646086/7744554880BC7420DE85A2ED1DA4864BF638AA1B/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1030707799276648187/40B549A0548A328C5BF1503A359BAB28BDCBAF24/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1030707799276657667/D054A8B1987F311D286EDCBD226AAAB316930C25/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1030707799276668278/AA0201D7A9B6336A7B0C229DE133303E85481135/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1030707799276673261/195A552797245E43FBD08CE0F6AC540B1F3B5C46/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1030707799276681107/346D73058468F02434A7353DDF53345DF396D726/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1030707799276707029/603E9AC26E4A060E2A3BEF884FB38AC460D4966D/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1030707799276708942/4159CDE36E4969B7D574A1D254B1AA78CE750673/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10479328327629399937/06FB8C795911392446F025CB16A67C3AA6D5BA34/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1053227062939311696/2F27E1162F9B7392D8A571B67322FADAF6C8D4F0/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1179328317495438432/30C0A23506E4E885415D083C8ECD4380D22B32BB/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1179328317495439386/24EE6CAE237F60820C8B6F64785D955C6E656874/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1188335243477759269/681A6264CEFCD12E532E95BDB945A3C359FA130F/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1188335431780619584/63FC4F797D8964E6DF9D392069B4D41E735A739C/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1188335431780620088/76ABFADC75E4343B8AA988037944461511EDA75B/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1293046270834845312/A1D10D3403F482F1C3AC1E64B331FA9A90DB3013/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1293046270834845723/799C32C829709104E2F73BE9E606C7B23DE8F562/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1293046436375832041/2443C8353CDCF0F6B0AF1CEBAC7ECD59994C6F91/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1302053624126664220/94B7786902FEDF4CAEAD95BF87125ED58F603760/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/13241465302746169021/6B2AC8859AAF1D133780B8CF4AE9D70E8E7CAA32/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1467561769778289567/FB7A10F351D37E7528D918E42455C2A333834509/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1487830416936533792/5AF650E73E96EBD8598C44CD01C67DAE2D6EAD36/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1487830416936559888/C6AE302C3029F7988B158C0EC53A738981433FBD/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1487830416936584902/262C3A9CC30EAE2CE9EB16BFD7C5EB867A4BEB4F/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/14932113910155976287/2FE0ADD70C2C4FF7E05353774AA6FD9B09E782D5/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16079218023307560393/A11A66EA4B73E650059F86573FCA12C91492E2B0/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1661230886759912861/E26F286505B49941DD8727E6F50ADE27E86DB14E/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1661230886759913536/A6631E6D735EBD0A8316C6068B4D0843341B88ED/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1662356550778084773/B60649E0FF39F412AA30EC13F22AD43CA85D5B16/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16688000021064738088/9AD1685027A796234FA9A3F72CFFAEDF843E5625/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1674743174462713655/4523EED354A6536E0CC7CA328EE1C76317B26A98/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1674743174462714184/3BAE92710B991A8B3631E0C94DFE9AFFE4167527/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1674743174462721111/29E0B81AE83D6F1450774FF7BE6D5CFD148F4729/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1674743174462721417/47C9DF5DD8A7735EB3A7D8FE20E4D02C39E63B7E/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1693900544060288098/1E914967B4F4599C14141E062769D083865B220B/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1693900544060324913/D2EDFE1A528B36A7EBBC59B35772D04542F981FA/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17340806108804505934/4B46C3DBA9709342C6038E6C339E9183773F7F4F/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1762564158254774361/2B4CE05A26817543D2619C1281A02DB9EF4576F0/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1762564594193106467/5B445E23BB5B4FDAE67C0A5B5BCA02E9C80A6452/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17684424075745909682/124E5795FBDB416DC894A9980D271DAFC1A8BA1E/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1807639172313456844/DA498E2CD1B88B9CBEBD39C47B8F553C8E0A45CE/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1808736232986502021/CFBB9D76FDA35B9D4FA4A24A80F470AF3DBAF22C/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1808736232987344986/DA918617728CD7BB9B09A199BE7978AE19F0E0B9/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1808736232987378202/4F7A89DBB1EDA2CD635E218FB3CE81417F1FD208/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/18109999757297310215/5DB2EDC94302F2260A40CDE398054AB73C583B2D/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1838039103106991016/129B027CF13FBD5C283818E338D0D074400C5769/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1843665431302917123/F2030A4FF1E905261A99346356FE6E71D52EE1FD/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1843665431302919448/31644D0BFD24DB4AA958F3940E96FD0433485A2A/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1843665431302948637/06E049D73BD6BC7A2312A0B1B249A43D8D83E7BF/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1843665431302949915/83D9C6AE1C38BCF7B66828B565AA768F1E02B1D7/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1843665431302972187/64970876ACDF7E18481BA3CA31B5A55A7E90A0B8/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1895470779509850342/1E914967B4F4599C14141E062769D083865B220B/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1895470779509862354/4403FB5A5F3C5043C4C90A9AB346E8C6E721D3DF/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1926995342924598038/5C7D7E768A7A8ACC3BA4FE777E10BB2B205D7A95/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2360517541611303304/D143940E58B0EB98DFB9AA58A9BFB9A5AEC80CB7/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/5070522239150027117/BF2382A7612CDD7EF897804FC92558458FB7956B/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/5070522239150224446/DA918617728CD7BB9B09A199BE7978AE19F0E0B9/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/5070522239152162569/19DF194E5DB9313DE90602A4B33AF1656511B194/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/773990320255750522/BE38A4140DF100CA3AED425D38EB4116860D6875/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/773990320255751655/07333CD443891DC69D07E0E3679AD45B69752DD9/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/773990320255753084/6701EACBEEECF764FE47917E49BFF52F6A290D16/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/773990320255756334/BA05B084D92FAC85F862F760731A311085C910C2/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/773990320255757481/9546E5202E7FC6938BD30EC97959344C10983052/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/773990320255757960/C009BCED6526F40154F46ADA7B8564643902ED5A/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/773990320255776740/493E69C409C1FBE8F187562BC67E2B2B959637DE/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/862862112361757797/322F79C2FD5472BBC1D6F3E0146EF1DDC8AF80B8/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/862862231312005851/8EDBCEC5152AA515EBAF0DD3E6F02A051F4FD587/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/862862503075024946/5C75BF31E712DC9D6EFDAA6DF0D8A27B179A1FDF/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/867365840805092358/9D3FD46C05BA806727DF2355BDF22131B862C76C/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/867365840805093829/57C1819AE1A7EC8C428A88DA749AFD3F71B0C56B/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/870741796651665557/E2140EA7766072218E964E569F95115EB448C32B/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/870741796651667189/48B87D04F6334F455363B240BDC05484C058AAE2/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/870741796651668648/48A234FE10FD022D0D4E3A3FEA9EECD8F7BD05E0/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/870741796651727987/7DF0ECFA9C4901619678D63A1B4F5A7FBA21ECA2/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/870741796651825397/DBACEA8F0DCB6181A43466DF6BB4F967C02FBE8B/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/870741890849681587/784DA48B49731ED4283F7875D353592F0EC4BB3F/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/871872486673845745/0053EB247028B55011E3DF85D417EBD2CC384A1F/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/929311994734178340/0885E6DEB099682BD2BC4C71D9665D664A856BA8/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/946202334139801656/FBA5030A482B47FDF01171E9E8DDB5E7DB74E4DA/
+- AssetbundleURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/9869220658246262651/472D7073BA1BF6D6019027F9A51CF64D571DB562/
+- AssetbundleURL | host bloqueado por el entorno | https://www.dropbox.com/s/1z862aezx88g9lg/rolling%20fog%20high%20collision.unity3d?dl=1
+- AssetbundleURL | host bloqueado por el entorno | https://www.dropbox.com/s/dcflzsa87zlj6do/tomos%20flame%20effect%20with%20collider.unity3d?dl=1
+- AssetbundleURL | host bloqueado por el entorno | https://www.dropbox.com/s/puzxdeh29rcgjel/sw%20relay%20tower%202.unity3d?dl=1
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1018320153794844480/9D57D81C05B69CAE944893DC8D42964072BCC197/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1018320153794875057/EB0BD5B2AB4A52D8FF9990816297643CEB777A04/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1030707799276668086/F23F4255FDB46E08BE1B0A24D3592506B4B6435A/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/11997347149138845823/45B1A524E42C6B089328DA5AE152CBB48E566634/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/12005664830971290148/7F9A74A162F6C387E79B723E63DA92211C783FD8/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/14259928964811681289/EB71CC40C9AA40E6C12DCA5A178ECB9F75A0BC8C/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1476570921183856238/4D85B13C9441EB043D687995C69F289DE4FA3CE9/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1484451438450509596/62766958F4553423A25ABDD07E484E08F3FDA917/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1696128786314201743/5CC7C00C7BFB9C2E2B60662CF486A42C58330EF0/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17623343760113800208/1CF4D99EA56C444297D389AA60B181FDD281F85E/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1777210408081000690/1AE987AD7CDF5F8A594DA9B87F76EDD7BFE40993/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1808735899839460873/669815D5FF32E8BD9CA1BE63FFD553229F40B2DF/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1829033806572991627/174B6F698249A2608F99D2BD8973C1CCF8DED6C2/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1832408124493965633/74D358BC677D5EE83182C4B0BF445D8FC127298B/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1928129161100124991/B55D6EA92D336FD0D968E720510CC9992A449421/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1928129161100127078/79652404B718611AB8886CBEAE714913F65833A5/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/41197979440873399/D803E60758A425C2B857D6D492574222A1E47F52/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/41197979440875226/CE0D06877437FE65452E94A4C3106AA6E2811B1A/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/41197979440890545/D9C838C05B9098E3DEDCBBDC66D2C89A1F4C72FB/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/41198075117796933/07AC95E3B4B993E762BD0F9A170B0DDF36BB92EB/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/41198075117808116/613409BFA79601C58863CCB7A91EB69CC41D645E/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/5070522239150258539/FB672AF9C905406BA0EF2B7E73417ACE12F5B30C/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/5070522239150289093/CDF6D4F18F53B6E57FEA1AFC4C652710639235B2/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/761598535703780887/2AA80F202C23BBE0FA9AC37AA7594B4AD58AFEFA/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/761598535703781978/2FF091DA6E13F0FF8160BEDECEDA0EEF68CFE881/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/761598535703782492/B1DB52775223EE732E260DFB8F6FBC0C9281F0DE/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/84845043866293517/127AB18FCE4ED5700841E09F6EA376BC9B612D5C/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960295039/1C44E566F20D8F2AD02EAE627E0D482588F293F4/
+- ColliderURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960325211/02B44F2CFB16B4BD8BF51E70A4628414A9DBAE04/
+- ColliderURL | host bloqueado por el entorno | https://www.dropbox.com/s/dhcw4bz6hge5fz0/Hq%20Dungeon%20Debris%20collider.obj?dl=1
+- DiffuseURL | host bloqueado por el entorno | http://orig03.deviantart.net/392f/f/2017/093/0/4/fence_by_itchydani3l-db4l4hj.png
+- DiffuseURL | host bloqueado por el entorno | http://orig03.deviantart.net/8983/f/2017/109/f/3/mesh_1484diffusemap4_by_itchydani3l-db6gkqy.jpg
+- DiffuseURL | host bloqueado por el entorno | http://orig06.deviantart.net/be0a/f/2017/187/e/0/box_set_254_2_by_itchydani3l-dbfdasc.png
+- DiffuseURL | host bloqueado por el entorno | http://orig09.deviantart.net/3705/f/2017/109/0/b/conblu_by_itchydani3l-db6gm37.jpg
+- DiffuseURL | host bloqueado por el entorno | http://orig11.deviantart.net/c21b/f/2017/085/b/3/pit_acid_by_itchydani3l-db3mlk2.png
+- DiffuseURL | host bloqueado por el entorno | http://orig14.deviantart.net/5764/f/2017/094/e/0/pipe2_by_itchydani3l-db4ozvn.png
+- DiffuseURL | host bloqueado por el entorno | http://orig14.deviantart.net/65d1/f/2017/115/8/9/ladder_by_itchydani3l-db75i95.jpg
+- DiffuseURL | host bloqueado por el entorno | https://api.battlemaster.online/v1.1/public/tts/themes/tts-theme-0c82349e-6c8d-4ef6-95ba-4ee3c2d6a5a5/battlemat?owner=8a72d680-3166-44e1-aa3c-2f7264f92202&cacheBust=84df8860f82e
+- DiffuseURL | host bloqueado por el entorno | https://api.battlemaster.online/v1.1/public/tts/themes/tts-theme-190bfe5c-c240-495d-bd21-59c55b67c2ec/battlemat?owner=0e35ba8f-5b19-4ec0-a9b6-1713c14a9bc1&cacheBust=87b14ee18806
+- DiffuseURL | host bloqueado por el entorno | https://api.battlemaster.online/v1.1/public/tts/themes/tts-theme-2fb37bb5-7648-4b3a-8f9b-bf70326ce8e6/battlemat?owner=edfba781-63e0-4793-a989-edf9fc4db5b4&cacheBust=9388ec3e5ea7
+- DiffuseURL | host bloqueado por el entorno | https://api.battlemaster.online/v1.1/public/tts/themes/tts-theme-6bec677d-1eb3-43e5-bb55-bc2f5f4d2b8b/battlemat?owner=0e35ba8f-5b19-4ec0-a9b6-1713c14a9bc1&cacheBust=62abc9fec438
+- DiffuseURL | host bloqueado por el entorno | https://api.battlemaster.online/v1.1/public/tts/themes/tts-theme-7b9218bb-b614-4225-9789-570836525e6a/battlemat?owner=8a72d680-3166-44e1-aa3c-2f7264f92202&cacheBust=f03eb621fad4
+- DiffuseURL | host bloqueado por el entorno | https://api.battlemaster.online/v1.1/public/tts/themes/tts-theme-cb268f52-7649-4bb9-8b09-86d7547e5b41/battlemat?owner=8a72d680-3166-44e1-aa3c-2f7264f92202&cacheBust=8564264bedb3
+- DiffuseURL | host bloqueado por el entorno | https://api.battlemaster.online/v1.1/public/tts/themes/tts-theme-grimdark-calibrated-v1/battlemat?owner=8a72d680-3166-44e1-aa3c-2f7264f92202&cacheBust=84df8860f82e
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1018320153794849979/0BDC2ECDD77046A722244AF1268AA5DA3A5DE53A/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1018320153794919752/F2A443252278F6615465EDD3319F8558B9038EC5/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1020574744034487773/84441395A586E8C1635C3AA667C637D4386B801B/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1043093746445993785/76099AB45F8127F2172E1B9BEBDE4AF712C3B160/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10560463885177470050/1671D74163319CC4A4FECDACDE08AC9105657ADB/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10791705633684981/982AEA58574FC68F39851B7804997BDE9D6FD771/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/12499173253472112245/B32204B3CC989E1E5B56EC55C1BA65A9A5B60909/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/12978352037778725442/FB91F6D2CD8F12D234C19C336EF33E775AE24145/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/13255643833716385777/6A67FAC39DD7631AB460168AF75209601FA91CDB/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/13354271058009550545/11B387080C08C96DE8080E494079F0F1BF47CCFF/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/14124440623579246927/18AF1EADFAF61F900DC8E27E134D3CE955F09F10/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1484451438450013048/D5FC18F11CF9C96AD7B438BF2EADC2FBA615FCE8/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1484451438450020867/D52B12D374F878749087F9FBF1DAA92A266FC6F7/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/15391235854703019423/EC77F1421F2E0C0D3ADCD27AE320F0797AB352BC/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/15468273666636806784/EB54B5FB3C7731C0C10FF60F64EFD8C8A5D13570/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/15878144705633340299/D10E2A572CF5B569C1F23C4E8E2A168DD496C88F/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16120858930330523412/94C2283C386CB1FC7B3281E58A3AE154D318A45D/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16249689256126435021/3FEEED71D1288F7BC17E686D0C5D19DBE6A7B791/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1656721113612384314/71C0FF4DFF47C11C69D33F495BA8963473C737DA/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1656721113612402173/ECFDD11325C88ABBBE5EDCFFC6E9345B8439A83C/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16617421087887886765/AB589628DDCF4E903EE58098E1D2ADFB31F083EA/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1662355871767265984/A0D3C8F37CDBAF79A825510BED0AF07418AF84A1/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1680393048673863969/983F4F94D4269C0DC3AAF94DC51B10447BEED569/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1696128786314204045/5FB0728614D0304EC5666E87BAE6BBC74AA762BE/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17148424187343613720/2AF499C2D971A70B59A6BE9FF757759C38BA8F47/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17336737342614186315/F7E7DCBC1DDC22D652D5309D33BBDB61126DF78A/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1768202868866625886/8249715ACC27FA7F2EEF234E4D43EED7374AEEDC/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1774951893767733174/1389D025352342F09DC4EFF60A592CF15B203FDD/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1774951956895285490/D8A71FEA2FAD46BE053B4226ECBCF00C146DA3EB/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1782839300486924211/725B5963AF2EC889B5BA6710D59D4A67ACC8030F/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1782839300487624215/651D9ECCBB937A8C7E97E1EA88033FA206498E88/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1794099437178109791/8627344F4CE8699CFFC6CAE7740986E299A381A4/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1808735899839460504/489CE6CE4EB0D3297434A77854CFB1F31DC539ED/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1808735899839463909/D0F870DB962905FF6111DFF8F612C32F320D76C1/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/18191609176260436218/48E59B2C5AB281CC0EAD1DCCDE62EC754C2D8712/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1829033806572958162/ADFC131F71CC6446077F60F87C980A9B9DCF7C12/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1832408124493966075/3E99CAF273D176E3848EB0FFBF5C09BC7ECF50D6/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1838039103107031726/A2289DDE11CD6795A6087D1CAF47F7B77DB0922E/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2030601882547755489/C312910402833A81CBC3AA360E3DEDE06556618E/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2031721158054027345/199A9CDDF46E048E6DB23358A0E3BAC147A0B942/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2031721158054060806/78D7A0E8246FB2CE6EAA8B7379A6073E6DD4C1CE/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2031721158075164481/257276D7498070E6274DF9B6DC7C0B358AB8646A/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2307598439223954679/4A73097F3E6D16CF3E6C3D4B609DC8DAE810AED4/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2307598978138770561/D76578ADDB53A50C76218AFE704559DC32142B27/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2494522727766117723/5825DFC62ED64E0F61C26BB3EBFAC48F00AD94E3/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2494522727766123637/FB4A8A1B9F98A459FA4BDC771A52AFCA29EEFBB5/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2494522727766138251/51F963B9934AD14355A5715AD2F5DA7025252135/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2494522727766140894/BCEC2085E59227D674538E55D67F03138376CC07/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2521527027784572333/9DD0E623DC9566DDC7190E96050471B41FC65B40/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/41197979440890236/EFB758ED0AA1FBDEFA91DD82B074194E8F0165DF/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/41197979440908305/C4DF652BB2ED1E2235A99C35B2D2B0CE1DB17287/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/5070522239150256019/4802F5F61BAA382AD556E8C8614096C622C6EC0C/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/5070522239152113776/74E94DC1D663113B79E8475ADB526282BEDED1EB/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/761598535703781887/D9F5886D37A0CC78DF682E88B6572D8E4DD249AA/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/763849417567939475/79A26059C8D9E1EFF22908151028627149431675/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/766103506719740532/4D923606BB4CF6C328D49572BD518A1CC7ECC467/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/766103506719764798/7BC1A0E7E7DB21C889A858D7C39357EAFF85B5E9/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/777364374937858246/9A5863CEBFBD685E08805A431093938575C70C4E/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/845970866272663442/6677485773A94F19CC7D9B4B4081A871675261AF/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/84845043863413633/A06C0CB118961517025223D49C8F00401D4A9E54/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/84846159839729945/FC008F35C5755026179642E71E87EEF63A0D2823/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/84846405862227342/03789A519A344A964755EAF57867E6AB83A17EA0/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/84846405862922672/9D6725C3069D6A24120655910213DF07A1873D54/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/866235466927268750/B06769290127CC7FA38AFA3B3306B2FE44939196/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/960840490639729749/6B6C24B43077D7DD8EFCD6C24BFD3758F9BDD67E/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960275507/6DC10366A2608E3276E79DBD72483D7FBB93D291/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960325104/1B4A94F23037AD2470F76A09C0CC8EEED0E2EDCD/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960356039/360A05F9EB83CC7782B5A3E9E7EA5B1C45B641C1/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960390838/6BDFE61DA76A27B20A064220B8098870360074DB/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960485706/75D357C6BB246B4F5AAB4988C75391ED39693BD4/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960491089/CD7DA7DF7E1D5DFA30D56E25F79CF81358938F2A/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/9881156866234878523/825758EA59A5D063DA4FC055F59CB5E672A490A9/
+- DiffuseURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/9942188108557793392/67DC2622F2D55EE65149957B3FF67A5264554FC8/
+- DiffuseURL | host bloqueado por el entorno | https://www.dropbox.com/s/amnm2ib8q5r1azv/Hq%20dungeon%20debris%20texture.jpg?dl=1
+- DiffuseURL | host bloqueado por el entorno | https://www.dropbox.com/s/angz0qxl0bu75l2/wall.jpg?dl=1
+- DiffuseURL | host bloqueado por el entorno | https://www.dropbox.com/s/vslemr8m9ki57kp/generator%20texture.jpg?dl=1
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10023301104553445793/111455CADDA34B36ECE1C818AE3E3D280019A8CD/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10052480018875144994/84F6A973EA51FDDA81F1501D68D0AB0E8183A5A5/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10077320387210175016/2DDD37AF3D0E002D1797BA0FE632FFC1DE9AF305/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10166258686952635656/1D57B65C481F76188C07CC44B6E4F7BDD1DE018F/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10240010139169984213/BA1383F5A55DBD03F706713B6744E62B869B2407/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10414887840964858570/99A5534BABFC41CF92221D94C06D97F32CA5290B/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10497406114449531062/855C33AF4F3DACC452A4B6E55F4266A63AFB3920/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10725189501194093173/79B1FA4E0A3B273FDBF8297758575217786EB219/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10860231550397787347/6ABB0246C4D04D265BBB000A90D761EF78BAC533/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10900026831055718474/9C753D0F60619D7317977032938C8D256BA2B05A/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/11007342521574924906/2BCEB8D0937B48082611137B25C766958F9A14D8/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/11268843308672867522/A02EAF704D19D02395B58607C68669EFC6E91426/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/11307434241215256998/213CA4E02AB9D179B505F1BDEC2273959A516537/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/11352561895852026089/C501D1394398095DCB859E56EAC714AB0A34D422/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/11418440500097148935/DAA29DC1DCFB9D74EA4942D9B9CE383720FB4221/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/11494550497682282414/7142AEADB78DE3ECB536D316E52C87B7CD0D8A06/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/11526613252888682705/9EF6989CFEF8321203E3378FDA4DD206ABA9CA29/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/11814548859306443067/D1894D9204FFC07FA03D5E61198EE482A839C8E2/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/11847882082640266734/C9E353F00C3EA2B6EDC2D553AD28E3BD93DA76E4/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/11884910226653908389/87A48B5C80318F9B2A8AC3E440770ADD5BDA557C/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/12207027231385444216/EB7A7DC36A255F2523AE6D505325658540DB325F/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/12223079765954060300/B650122000F363123A3A59781D7383A4C1855C90/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/12407233954999210314/ED3B3552A74338ACB185243A879CC6937B853D53/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/12419040952190615702/93063006816E940DC6B3C4B6423E2983F7645EB2/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/12547535006516769936/0C45FE1ADB85ED27FF691A0C2168C2E0D75CA627/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/12610312447844667485/309AD755B3F8E2CC29645B2F45D86CF0A64DD2D6/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/12621637307108090296/A043A933543DF7E9BE6ED64A424F71DC6AD55BA2/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/12965250551335682060/3ED9AF21CEFAF8BA3C85E3E0B9F4B236D99AB3AC/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/12989761253854919183/3696A2AA4417478E11D759F2BE6F1151FACEBBBE/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/13102471869754003764/C695F9AB3541229FC3F1C65B9A6DBE3477881830/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/13653870230973700995/2A2DC488DCC3EBA117FA0F094C0598CA784B7EDF/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/13906589989357356010/FAE769F0898AB673F1DDFB8929CB91B7BCDB4A80/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/14174731495940729929/C1658B77073CD6BD0B8F52F84F275B18A48EF0AC/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/14204467169034906757/90D844907821628D44190C794FE55E79522D1E98/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/14205131232386726784/F9171210E430034A69D35FA3C6D68CE9D9282949/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/14281077347595170239/4DDA5B1D54FE3855BDE956C9BFC4AE6049DD6D3F/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/14356270767041784170/E704470207E6A03E7CD05C2E519F62141ED0EB46/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/14616376219063280718/5E706B48B0E2418C7137D8EC29B57BFECDA2C219/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/14823558094290754437/6934F1997F8F685F7C2C0D32FFF353EDBE0C694D/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/14865554313832030393/C242140364F698D75DC377AC72A0C044518E3859/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/15000337411845307094/20DA2F1BD6B6637996C5D5402437F7AC10CC5523/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/15141300183119354983/4BA57BDC9210E72E0BC1A0479448344A3E4A232A/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/15500734393700350245/222942F65EDD11F4493E6B3F0C373E521270492F/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/15708508036129358626/836A4FAEB85E96A58A23C1D4C1FD5BF69A4FE61B/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/15734391915450602027/F99CD64CD20654910CA9B2E9A25A4CF821FA2BED/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/15892964596396572456/40BDBD222373F02BF411711DFA206B7C5346DE00/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/15964189884258223130/64989C556289156F41ED611D2863BE209800424B/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16063695091788257712/FFFC4488A79789C59FB04451285F04CB418CDD45/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16251286649762647271/D14930CB5DFFBA63159B536EA789E026FA4E0042/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16266020116348468467/D616922909BEB2521551FC79A9DFC4106734C49A/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16374738916867622471/0832023593C78B463717A69430940B9B9DFE71BA/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16664167237258275829/47A3B4B8949BF0FA2379D0F8BD5E43D701BF8F80/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16732380205730747883/22F516E8CAF545D1C3ACF1BF8321A02CBE18B921/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16733683103814140138/C6D6F0F4B2691DD9A5841524F6F1769BC9978103/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16827731890214318341/08DFEAE0C28E0386FB56006A954E6A4147118CAC/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16846290246714825462/10DFD80A6346D32F6F3D1C59083164FE478B20E1/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16954500003545467278/43F2C0C37244CA34EF4CFA3739D60B1AF640217D/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17059370774054840864/5E0098B59EE4934BEC6F1824D23CDB2679754B9B/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17154737992020029813/FDE1F1A4FA8CE975C614375815ABFD456AD73B6D/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17162990015405075239/C59FED3C9ABA80F2BEABAF9BB927EDD28FCD7293/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17230300112748226553/AC4B4BA7BFE1759323C3591C09688E92D529428C/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17606524283333188738/BAA80BE64BFDD0ACB9BA94CDAF2919A26F109B51/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17639667444632969433/BC11AC3A9D7B7451C30ABF15673BBBCC133FD89E/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17751034364707899163/DEE9EAB09B9749D25EAFCEE2AFF6DC2F4E877F31/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17921060666263963697/9477A7143FE34481B5F976CEF27128AA17A38D69/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2047496435699508805/74DFBB799CDC6FC6F1D2142216AF9B997C8D8F17/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/9502157286245212833/7AA7C9F4487159F09E3E5095E278146C59BDC7C7/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/9502917889326224012/FA952F7D88D78D69FBB290F985BB24088D77338D/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/9635761818838441373/D5C8B2FA21314E2F2725F03A0907B30E2E749116/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/9657454674601298030/84F6A973EA51FDDA81F1501D68D0AB0E8183A5A5/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/9854032674073206231/CCE91960A6E0845D0DA14A004A868AB3ADFEA49E/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/9891636692300870329/3F95185A158BA147AC09298B097F6F69303A32E8/
+- FaceURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/9933501548646408716/DC8C0A9D52F0DE34D08E36BDD1CB940189F37554/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10049358500231104139/B10C58B14CB8D2C666635D3CC65B906FE82F0182/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10096175161667092493/A6287ECD0E8BCECD2BB8F114807109BEB151A377/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1043093746445924623/36C670895AA03ACBB8D20E6D8D417A1DE1DA48E2/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1043093746445932228/E99449B8FF6C40FDB21B63D2E314486D6DD3E45A/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1043093746445937329/E9344C86DC220064302E370F9A7DBFCB2AB39E06/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1043093746445938267/3B826BC2E870235B79678D090211FB27799C55EC/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1043093746445954190/5FED3F3778107D9A7A4415FE36E182E64F2B833E/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1043093746445955187/501CF1A14573EC0BE1F5AC993A5BFC458840DA92/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1043093746445956247/26FE4D8E7323D9E230473CCDB0315BABC0B4040A/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1043093746445961846/8A4D55F9606E245804864069E251FFB262C4F117/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1043093746445963830/12F8124449675D4393033565E3DD01F65CF17044/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1043093746445966902/2C5731E40F4EBF5E2D0C853818CFB93CE75941F9/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1043093746445972109/D97CCFD3FDAB882D5026AE4704397A2DBB184925/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1043093746445974108/59E23F0B6EB7538258A741955B86471F33783E30/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1043093746445978663/72F0816759615062577B3F3C564AE975D2BA8E18/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1043093746445990487/D8E2137D80EA4EE7E531F0A10C62F32CEA1F62CD/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1043093746446109966/0FC13F718FD35FCF9BD3E37F549478F86DF64C74/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10577368540891568977/A9D18639DAB97BFB6BB7478061E8A43AF13343A3/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10596262547218845676/80BAF98E755A30DE66E70E8B26B7431C90B656F9/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10750067844035422829/07D45CB5BFA2797712B9D14914AC0C06AE8B4F9E/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10791705628595329/9493037F3CE262AB126975A8A85CD9848F094CC3/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10791705628595362/5C9BC2DB8F570DA928B6FBFAD07AAA0B02883363/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/11098337360439051439/FB35717A49E281348F8FA1382DB5C638D966A84E/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/11525460984140145217/1F22571DA69F5C00B3563943121726B76B226812/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/12009848354843382953/7FA10C06EFD168359F395B5A0386DCA26A0A9021/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/12240846766101287574/A5ABC380D57B64C61C79EDD2E2C4FB002A65BD7F/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/12898265374851711210/0D3BA9B40B7694C5C8A0E0BB676ECD39F7C5A6F1/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/13099153343569207665/9273B412D6CAA23A59E6ADAA13C6D39EA3F66DA9/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/13111807940430769035/CBD479C969522BBBDB4953C9C332980F947417EB/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/13215125677209945797/8CB4F5ECA2408950AB42F9170C7D6644B29CBBED/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/13343950658874597448/8C16114AB202447150E38194AEC35A73A8588C1C/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/13578796208054333397/208B15C4CD723905CB2C071A22EC3AF8C9E74D84/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/14409734423476883882/6CB68D1AD6716A42A7652EF2CF0042283CF3C746/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/14484828145720930275/8E3D4B7C6E3B1D990137DB1944B798FA3895EB11/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/14913629991877280097/E2F91FEDE2B72872028E7CDB1F19E5689B60CFFC/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/15189500708022316921/0DEE6EF800E57B936D2170E5ADBA36C33C829F9C/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/15408236362422630855/5B2EF93025FA2AAA08F7A3718C8EF674A79987BD/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/15594386820679284179/B2DA68F50F401975B9DE21AAD5B0BC55210784C5/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/15872277241649270468/57AAFB6A95185A6811D5DE8CC50D7080C1E50D6F/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1651094778154750260/726A3047E70D451AF1D60DD51E06DB4836F86860/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16574075971847558735/A45728C8B46A93E7D851C72031821D1306E03B27/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16858664454600794287/58B272FA41B40D14F6FF38C3D2D49D0D2A27274C/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17350645795018514721/238B1C2FA469454BE59F4428BD890E480CA0C846/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17695437947738351576/2CF97D4266D04FE765E658FE8204720BE5EC81BC/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17748053706262387093/0AE5E8CC3E60B7DDB33A641702CC167C97E58213/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/18098782768342139719/58F0449D22E5DB7A78A4F863E690BC5B9EB17D55/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/18116541524647504932/67C008E0C26D38A48107A612A2CB8054E20A03F4/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/18283895009815519438/0CADB1DD445663D1495D8638459AEA6F1EB8E508/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2031721158053324381/FE14C2FC0F73CA031BBD48563ED7B9F88B88E13D/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2031721158053368768/78FB88D61EF47427B6EE65DEDE752C68904AE444/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2031721158054040722/1A7B8F00C44BAA286D079B3F288223B411DDAA1C/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2031721158054067937/0F93B8759339E1D876867F1295351503B4756D5C/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2050859734655405230/B19FF142D107018DC0668D67D4E868A1FD20AC8A/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2492263681563743440/3DD0E554CFE19A94D87ACF649B36E0ADBCAABD27/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/9377321986448328066/6D0DEFFA62285F521712420640A05E55B8667301/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/9633452287099972292/3E3D05BD43C3614171D5B04A7F840BD1EABC5C08/
+- ImageURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/9858426759466265784/7F1CFB05FDD791B9D189B298AF6E93D879A5670E/
+- ImageURL | host bloqueado por el entorno | https://www.dropbox.com/s/1dd33bhvy2eccsf/7E5_Rubble1_JVG.png?dl=1
+- MeshURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/v1/battlemaster-rugged-01-shortline-5mm-border.obj
+- MeshURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/v1/battlemaster-rugged-02-smallrect-5mm-border.obj
+- MeshURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/v1/battlemaster-rugged-03-longline-5mm-border.obj
+- MeshURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/v1/battlemaster-rugged-04-bigrect-5mm-border.obj
+- MeshURL | host bloqueado por el entorno | https://assets.battlemaster.online/tts/terrain-plates/v1/battlemaster-rugged-05-triangle-5mm-border.obj
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1018320153794844071/255C263EB67F7897A5FB1DA8915A12F377127FF7/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1018320153794875680/72B56F5D83FFEABB1136496A318EDD9FB6615E07/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1018320153794919619/1FAB190591268686CE81F3FD2DD32495B42D089E/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1030707799276668009/CD2CE1857BF50794B6095EF915DB538C5A1B66FE/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/10327717162678127597/927F888D2733CBEA5D60C40A914780A06C011B37/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/11605865907830540655/DCF8F44719D080016C91B4891AD6C57789BAD32C/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/12101833412398308697/3DB860B258972F76703C05EA96A7A5C183A17E7D/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/12777690020177623918/81990F07D5224241449D89B6BDE3C535BAA371B3/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1325697898864591320/E2A37E7DD83E0090790DA54884B76964144EC0E8/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/13922159963118190452/BD5978E144D07DAE35F461199C9C58C00E9B7243/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/13970361235614759654/54996A4287ADAB94AEFF563EE0F39AB0791B2869/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/14381544395778251461/2D26EC12FDBF72EA3710BC779091CFA0AF4754CA/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1484451687985450357/7A0B8E54B9153ADFD42F32ACC7A595E1965135D7/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/14851101949198209891/CD192802DF25B9C21DC4B5C4DBAA92D24D257D5A/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/15535660822349949042/B7C0B879A8DB1BAD309C620E91515307E1382495/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/15820265501726824465/97938A4784E70D0E340C930F86FB8DFB74332F3E/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/15862999055407951654/C0C3CF63CF91E09F9DC0735931ED1E796E55B270/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1626318952222104146/49842636D55BBD66AF23189C41B854C10DD9644C/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1626318952222104693/D9C0DB97753ACE767F259C31B28FA55C90350DB7/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16358902216039158360/36904DEA02E25C44C16E4C08AED1D2EF7F92A4E2/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1655598926706034915/3F84CF7EE6C643D38B21DBC95F814D09CBBD9937/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1660102063049489276/CC39BAD16D7046F6171B5B565BE67333FF024F50/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1660102063049505639/17AFD0B532B14D9E776C851A7B9867D3025C4FB4/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1660102063049510972/10E87A55A68618304C2FEEC5B7FA0282C9D1E041/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1660102063049519425/7A8C5BCEC69DAC4720253050EE88096ACFE13833/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1660102063049521697/5702E5C92266002E47C4C7A536B1AFED2022F70A/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1662355871767268888/31FBD5472997167A1539FCE66468FE52854DDB47/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1662355871767269035/D0BE71D1F4A23617CFB9071ED1DE96CA5B0BF433/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1667979695693079910/A78B58F14BE97ECBD65B231DC91A685EF6AAB002/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1667979695693117935/6D304BCE761C6F44AB7C1DBCA3181EB6DE9305CE/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1667979695693153187/E31E470165C09F7C2654571A3D6E4E1C565C021C/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1667979695693154043/D8DC48331FAE97687DB0C053C127D952A2D4DB40/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1675864420940309615/48FE68E454826D7021CAC44678176BC9A46A3A40/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1675864420940317515/4F1DAEBC722641137911702AA371F7ED9C1EB4EC/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1675864420940321586/CF439D7E3689A31CE90247AA0396AB9E565F3BE2/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16807157727547096867/879C4041480B398F22B5466BE1FF6F0C812C366B/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17059421103808202296/4FDB086C331C928BA20C68A4BC23EA948516C770/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17078008105170289585/DBCFFA451CFABB738C938ECD4947BDF4409DA906/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1745683837330445914/2A9D706DDD2C795FED111DCB8401BC2B54A8F5A9/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1760312056756097097/6AA7623B1CBDCDC170382B7B5E96A10CECA3F9B0/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1768202868866625675/24BF4A5809454F1A09E44C9968428D9EFACD0569/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1782839300486923937/1963428F38513B5D02B71C26921B32B983CCC234/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1782839300486930196/96E2BB886B344DFA1B508A40ED3099F800A853C7/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1782839300487677889/7FBEB344ACB07E41331C3707AD0A14BC44158BB1/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/17947536290261513535/1C3319996368964F4E895E58C4BAD2FE3E653DCB/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1808735899839470656/19D2D417A4CAAABC645BCDF2968C3B8EBDA7CEF3/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1808735899839475879/7857C3845524D0F3C62B043DC2FECE02EDE1C341/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2307598439223954135/16BCA62CE06F60181C9C6F2BE2A02540599C741F/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2307598439230538007/E9C74DF703539BC3CAFED377B9B39D07956231D6/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2307598978138756899/C632B3A3EC120468256AF0CF90864A58DF5EB692/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2370650640761893081/C1C11BE7A43B5AC6713D33769CC845E3ED0A42C2/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2370650640761982114/1ECAC44DCAC6B27C846EA4737A7CD0AB0BB2629F/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2468606470792018506/3B7E693C8DE31067A3FCF89E181FB6792CAB0B7A/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2494522727766643380/EB0B11D6CD15B2DBCAD9158E20A0359572A20EFD/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2494522727766645067/0EDE2D4898D49434532F6D194C773C2F1FB6DD27/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2494523090775151239/06876BAEAAFE383A2DF723558E06AE7E6092B9D8/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2494523090775162026/5E6C274426C009B895182A7944CAC3E296ABDBBD/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/2521527566470165356/EA934AC2FD53B78A802BCE4952342FF549239A8E/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/41197979440872827/4F48A3DC5DAE32E4D5B46D128867CA087ADF591A/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/41197979440875072/FA51A9BF4CB32C18CB205599996B9E145777B5B7/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/41197979440890080/932D309705BC78D26563079370E113AFAE2494C7/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/41197979440908171/D724BC01FCDC669FCCE92928ACB066BF50B528B5/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/41198075117802887/EDBEFD25314B52E1393AD7BE64A6C3184F4F4892/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/41198075117806706/8785820B0DCF30D69E3D73BE03C83711D4BFEE05/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/5070522239150251080/5E9099225C5924153B7ADF265E7414278BAB0997/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/5070522239152086316/255C263EB67F7897A5FB1DA8915A12F377127FF7/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/761598535703781802/D95CB1989330A09DA9E760F8AF8EEBC6E673C304/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/761598535703782241/C3316121D62A7F0EA5BF23241D8D2B87B6DFA2D9/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/766103506719750573/D4D870FD8DE7312579751B43B6768302A19B04A4/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/766103506719751298/FB2E1D6C0F74C2B1CDA0532BC1344C1BD847E938/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/766103506719762282/CFEDDCD18352D8D43278E8319E2F527218E67F40/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/766103506719765808/CAD64C2BB1A8E1905A9A7D4B3183D465D2EA2E92/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/787505667313749786/65B58D08757D9850B3CC86667A0F521F59D5D2F8/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/84845043863413451/F5BB53D764C7730489BE0D3D14D6AA82A4DE1FE0/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/84845043866296066/F497CE2474EC66C97D11CEDA6A64FF49FE6603AC/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/866235466927273398/9596DE5546F13DACF9D1000134F4A559DAA4A48D/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/955222594990499386/B6A7E9A9F4F51E760AC9EFA46AC86012485F888F/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/955222594990504687/B1665286CE1411AD02A0E921E9806097B2CE52A2/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/955222594990505337/8B11FB43E6536B54055AF36216A308007D8537C5/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960275315/10DCA4D9EBF6DCD66685727A6777DAEEC5418583/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960285675/75752C5EBB9162C8BFBF84F8773F7D036751CBF9/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960290248/1C040EF3EEA1B5461A4804D081E3FF5858E63E56/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960306381/0ADB2E674D12AE119259CD59CB61812FEFF78720/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960324946/D7B449C6F947A9875F4411D9EB34D898455BB5DE/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960345103/1111B217EFCAB7721989A2A641DFCD7B28A13DA6/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960355894/EE0DB74CC6D8355298E792B43830F2B416AB08D4/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960374945/323AD38CAD047C523F11D650573C46F48257511C/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960485545/124CFABEAE27FBACD6FD2C62B6ABC50D56C7FCA8/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960490839/B1E6FBE5C594F53E2C86EEB6CA9FB0FB5E8C29A8/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/961974277960515453/B159DAB0EDE76D10992BE1A53D0B17EB1D2EC483/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/9807688272829511391/166A53FA02A9FFAA5C36EC7D39F29371440A27CE/
+- MeshURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/9831823964526367983/370AE6841CC0AC572E40DA2F14603828485E51A1/
+- MeshURL | host bloqueado por el entorno | https://www.dropbox.com/s/0y1vdl9hhujmkz1/Hq%20Dungeon%20Debris%20fix.obj?dl=1
+- MeshURL | host bloqueado por el entorno | https://www.dropbox.com/s/n4g2hz93jl20tw5/generator.obj?dl=1
+- MeshURL | host bloqueado por el entorno | https://www.dropbox.com/s/xs2wjdt6hrwh1dw/destroy_wall2.obj?dl=1
+- NormalURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1018320153794847254/DBB28E40ADDFF4719B17E1CEDDE73850398E1F89/
+- NormalURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1020574744034492219/51AD94C67C53FCAD9C9596D2926F79C61A49023F/
+- NormalURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/1754690801638550461/EF5789DEC1ED1A71F70D1412D9895CF63B8118BB/
+- NormalURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/41197979440873092/DBCD0DE0CDAA0A5255CED72D7A54A9284BE8A2F2/
+- NormalURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/766103506719740859/E536AC85756588D69A79C17F7FE161B64DFCA057/
+- SkyURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/11711732966210856021/F99E5E7755D6EBB1C5DCB05983D6532FB2EA6574/
+- SkyURL | 404 (ya no existe) | https://steamusercontent-a.akamaihd.net/ugc/16805203645890628656/C1FA64548171B2E9FC34434AE70EC46E5511E0CE/
