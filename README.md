@@ -7,3 +7,5 @@ El índice es global (orden de tamaño descendente entre las 5804 texturas medib
 - Archivos de este lote: 81 de 81 (1.66 GB)
 - Más de 95 MB: convertidos a WebP sin pérdida (indicado en `fmt` de index.json).
 - Fallos de descarga en este lote: 0
+
+Lo omitido (404 y otros hosts) está en [OMITIDOS.md](OMITIDOS.md). Reparto: los lotes 1–8 están en WH40Kmax1…8.
