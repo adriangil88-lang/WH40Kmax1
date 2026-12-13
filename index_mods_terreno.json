@@ -1,0 +1,770 @@
+{
+"30000": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/12972247290629094101/98A2CB26794B53311EF8B5D14DF2B36D0A5BFFFA/",
+"bytes": 171159610,
+"fmt": "unity3d",
+"parts": 2,
+"tipo": "AssetbundleSecondaryURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/12972247290629094101/98A2CB26794B53311EF8B5D14DF2B36D0A5BFFFA/"
+},
+"30148": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/16632536147976101431/A6A092B8B94DCA8695A1711F4B94D5BA8099F9E4/",
+"bytes": 1957364,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/16632536147976101431/A6A092B8B94DCA8695A1711F4B94D5BA8099F9E4/"
+},
+"30156": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/16739654957688740585/6A800B31B5EDF6912E82B1AD9AAB3C13AC99492E/",
+"bytes": 1737847,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/16739654957688740585/6A800B31B5EDF6912E82B1AD9AAB3C13AC99492E/"
+},
+"30164": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1761451696481936406/CF203BA0567BCCC7126288D788B9CFC60020155D/",
+"bytes": 1587816,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/1761451696481936406/CF203BA0567BCCC7126288D788B9CFC60020155D/"
+},
+"30172": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1829033806572959796/674B19C03847C6FB875DB0C2A2BEABFEC92ECE28/",
+"bytes": 1391960,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/1829033806572959796/674B19C03847C6FB875DB0C2A2BEABFEC92ECE28/"
+},
+"30180": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1667979695693119101/DF047D922257BC976744D26CB4D436A5E3DA88AD/",
+"bytes": 1137696,
+"fmt": "jpg",
+"parts": 0,
+"tipo": "DiffuseURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/1667979695693119101/DF047D922257BC976744D26CB4D436A5E3DA88AD/"
+},
+"30188": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1484451438450018867/A127CC0E809409DDF1104247A63ACE3FC85330F9/",
+"bytes": 1016238,
+"fmt": "jpg",
+"parts": 0,
+"tipo": "DiffuseURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/1484451438450018867/A127CC0E809409DDF1104247A63ACE3FC85330F9/"
+},
+"30196": {
+"url": "https://pastebin.com/raw/CYMd9YLi",
+"bytes": 923,
+"fmt": "obj",
+"parts": 0,
+"tipo": "ColliderURL",
+"fetched_from": "https://pastebin.com/raw/CYMd9YLi"
+},
+"30204": {
+"url": "https://pastebin.com/raw/ehDrtd6b",
+"bytes": 1537,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://pastebin.com/raw/ehDrtd6b"
+},
+"30212": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1715295386022065834/C8B76AB649CFC66B4677CA54BE10ACF5D78A8FD5/",
+"bytes": 1385115,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/1715295386022065834/C8B76AB649CFC66B4677CA54BE10ACF5D78A8FD5/"
+},
+"30220": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1774951893767646093/E8F186D7A7367609C56789686A7D5A365DEC19E3/",
+"bytes": 927101,
+"fmt": "png",
+"parts": 0,
+"tipo": "DiffuseURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/1774951893767646093/E8F186D7A7367609C56789686A7D5A365DEC19E3/"
+},
+"30228": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1484451687985474008/452A2D13AB716292657C9C9160FCC166D86653B7/",
+"bytes": 852885,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/1484451687985474008/452A2D13AB716292657C9C9160FCC166D86653B7/"
+},
+"30236": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/14227027179477266431/40831B25005E5688C9FA9B51C2257D92BC7C1E82/",
+"bytes": 779852,
+"fmt": "png",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/14227027179477266431/40831B25005E5688C9FA9B51C2257D92BC7C1E82/"
+},
+"30244": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1018320033334569526/8913B9D4F6EDE36B0E4A011A51751FBAA38F5D23/",
+"bytes": 725446,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/1018320033334569526/8913B9D4F6EDE36B0E4A011A51751FBAA38F5D23/"
+},
+"30252": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/11657479766557974818/6B4FD1AB2E81D5BA9D54A8B358C182DA81E4E67E/",
+"bytes": 650370,
+"fmt": "webp",
+"parts": 0,
+"tipo": "DiffuseURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/11657479766557974818/6B4FD1AB2E81D5BA9D54A8B358C182DA81E4E67E/"
+},
+"30260": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/15867782551252781716/6DAFE1EB00B6284A1A47DEAFE8D68AE904B0446E/",
+"bytes": 588508,
+"fmt": "webp",
+"parts": 0,
+"tipo": "DiffuseURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/15867782551252781716/6DAFE1EB00B6284A1A47DEAFE8D68AE904B0446E/"
+},
+"30268": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/961974277960390535/F4ECDA602C9FBC4FD2E9EE42B8E7078D17D6AF3C/",
+"bytes": 545301,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/961974277960390535/F4ECDA602C9FBC4FD2E9EE42B8E7078D17D6AF3C/"
+},
+"30276": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/961974277960375131/8F80FD31D7E2903074912E6267E051C8FE383874/",
+"bytes": 521021,
+"fmt": "obj",
+"parts": 0,
+"tipo": "ColliderURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/961974277960375131/8F80FD31D7E2903074912E6267E051C8FE383874/"
+},
+"30284": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/2047496435699509565/A09A5FE50B95E7A67972E9AD0CD415C39F16C6A4/",
+"bytes": 496829,
+"fmt": "png",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/2047496435699509565/A09A5FE50B95E7A67972E9AD0CD415C39F16C6A4/"
+},
+"30292": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/2019350432616128248/455161B61B44C9434F885B29F0C8C0D5C46BCBC7/",
+"bytes": 475989,
+"fmt": "png",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/2019350432616128248/455161B61B44C9434F885B29F0C8C0D5C46BCBC7/"
+},
+"30300": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/2031721795447373752/D4E49E7A691CE80E1775398C480D4DB76FF098A1/",
+"bytes": 434622,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/2031721795447373752/D4E49E7A691CE80E1775398C480D4DB76FF098A1/"
+},
+"30308": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/11146333791069500832/147338F50B9AAE4A4436D3ED6000E8C38725C3DB/",
+"bytes": 411169,
+"fmt": "png",
+"parts": 0,
+"tipo": "DiffuseURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/11146333791069500832/147338F50B9AAE4A4436D3ED6000E8C38725C3DB/"
+},
+"30316": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/12157598031073338401/C3335EE4E9D14B859DDE7502ABF5CFE60813D796/",
+"bytes": 357042,
+"fmt": "webp",
+"parts": 0,
+"tipo": "BackURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/12157598031073338401/C3335EE4E9D14B859DDE7502ABF5CFE60813D796/"
+},
+"30324": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1675864420940295921/C27FF631C81C103040B97C16DD1371BACFE368ED/",
+"bytes": 313749,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/1675864420940295921/C27FF631C81C103040B97C16DD1371BACFE368ED/"
+},
+"30332": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1774951638942014544/3F4AF4D7F98292F537A8E3478CBCB0C69315A68A/",
+"bytes": 293852,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/1774951638942014544/3F4AF4D7F98292F537A8E3478CBCB0C69315A68A/"
+},
+"30340": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/9506935993189487950/6FE58500C0BAD73231304F590B5E7C0664F998B2/",
+"bytes": 276584,
+"fmt": "png",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/9506935993189487950/6FE58500C0BAD73231304F590B5E7C0664F998B2/"
+},
+"30348": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/84844897394148471/9EE550079DE370F634FC52909440FBE637710A20/",
+"bytes": 258579,
+"fmt": "jpg",
+"parts": 0,
+"tipo": "DiffuseURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/84844897394148471/9EE550079DE370F634FC52909440FBE637710A20/"
+},
+"30356": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1774951893767754341/65B907BF0C19EDFE69185C91E3A54FCEA371E582/",
+"bytes": 238644,
+"fmt": "png",
+"parts": 0,
+"tipo": "DiffuseURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/1774951893767754341/65B907BF0C19EDFE69185C91E3A54FCEA371E582/"
+},
+"30364": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/10283492527483279449/78ED38F773AB8F365D45096B227D6C9B324EF55D/",
+"bytes": 226058,
+"fmt": "png",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/10283492527483279449/78ED38F773AB8F365D45096B227D6C9B324EF55D/"
+},
+"30372": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/13010387546801221302/5C4BD741352EA2EFD9EB642178AAACA4F853518E/",
+"bytes": 209349,
+"fmt": "jpg",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/13010387546801221302/5C4BD741352EA2EFD9EB642178AAACA4F853518E/"
+},
+"30380": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/13444090955675790861/7886B2974C8E83F366E6C50974665ED9A915BCE8/",
+"bytes": 203464,
+"fmt": "webp",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/13444090955675790861/7886B2974C8E83F366E6C50974665ED9A915BCE8/"
+},
+"30388": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/10986406499842860199/E0E334FE10BAAC05C2312C4A7902A2EBFC4190EB/",
+"bytes": 201476,
+"fmt": "webp",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/10986406499842860199/E0E334FE10BAAC05C2312C4A7902A2EBFC4190EB/"
+},
+"30396": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/10238758243817528205/9A74851D4B1325A46397BEEF782C68218ADEBD42/",
+"bytes": 199502,
+"fmt": "webp",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/10238758243817528205/9A74851D4B1325A46397BEEF782C68218ADEBD42/"
+},
+"30404": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/11365585295385622959/62449A3C550AD87BCA7D1D884AC12419AFAADE2F/",
+"bytes": 195956,
+"fmt": "png",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/11365585295385622959/62449A3C550AD87BCA7D1D884AC12419AFAADE2F/"
+},
+"30412": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/9280124032599352282/B85D8D576A3193952415CB506B674270EF22DFED/",
+"bytes": 194498,
+"fmt": "webp",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/9280124032599352282/B85D8D576A3193952415CB506B674270EF22DFED/"
+},
+"30420": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/15358634756608828536/9992615307F5BE01A1B56EE5A7DA7C884E14799C/",
+"bytes": 190674,
+"fmt": "webp",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/15358634756608828536/9992615307F5BE01A1B56EE5A7DA7C884E14799C/"
+},
+"30428": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/16605753610015715736/CAC49E685586C5CCE5734C10C6BEE0A7EA3A504D/",
+"bytes": 187153,
+"fmt": "png",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/16605753610015715736/CAC49E685586C5CCE5734C10C6BEE0A7EA3A504D/"
+},
+"30436": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/11193466294892232708/20D13E8DCEE80DCE94B133C15C0C63895D0135BA/",
+"bytes": 183442,
+"fmt": "webp",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/11193466294892232708/20D13E8DCEE80DCE94B133C15C0C63895D0135BA/"
+},
+"30444": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/10455628378492236629/04034C9086040E5AC80229D5DF734B3ADAD6ED12/",
+"bytes": 179709,
+"fmt": "png",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/10455628378492236629/04034C9086040E5AC80229D5DF734B3ADAD6ED12/"
+},
+"30452": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/11173502620683571561/2C56A7ECEEAFEF7250CA01B610D5C8FC50949A97/",
+"bytes": 176924,
+"fmt": "webp",
+"parts": 0,
+"tipo": "DiffuseURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/11173502620683571561/2C56A7ECEEAFEF7250CA01B610D5C8FC50949A97/"
+},
+"30460": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/16835027031119493724/C9A95638A18A0917C345E5A71A8231D1AEE302C5/",
+"bytes": 172088,
+"fmt": "png",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/16835027031119493724/C9A95638A18A0917C345E5A71A8231D1AEE302C5/"
+},
+"30468": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/12348423560868878688/585078AEA405523E678F0C89ECB1601AB756CC1D/",
+"bytes": 168439,
+"fmt": "png",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/12348423560868878688/585078AEA405523E678F0C89ECB1601AB756CC1D/"
+},
+"30476": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/9309950017521191165/606D6EC86B5CB778291D27A62AB32137629ACE0F/",
+"bytes": 158853,
+"fmt": "png",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/9309950017521191165/606D6EC86B5CB778291D27A62AB32137629ACE0F/"
+},
+"30484": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/17279882221537832302/016CCAF60C4D4DDFBDE125E7D072E18AB9F467B0/",
+"bytes": 154283,
+"fmt": "png",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/17279882221537832302/016CCAF60C4D4DDFBDE125E7D072E18AB9F467B0/"
+},
+"30492": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1674743174462721049/E52DEECDC3AB8EE0D62CDAC701F3836FAB0167C8/",
+"bytes": 144896,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/1674743174462721049/E52DEECDC3AB8EE0D62CDAC701F3836FAB0167C8/"
+},
+"30500": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/786374678935714518/5D8654504536CD97FEA40F29B6446E43556B2432/",
+"bytes": 139515,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/786374678935714518/5D8654504536CD97FEA40F29B6446E43556B2432/"
+},
+"30508": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/16327541629599954330/8478EE46A3CDA5D0DCAF36C616B47196F7EC5D9D/",
+"bytes": 133761,
+"fmt": "png",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/16327541629599954330/8478EE46A3CDA5D0DCAF36C616B47196F7EC5D9D/"
+},
+"30516": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/15150593810764193083/72C0FA44FC4037C597BD588BB3E1CAD69D743AEB/",
+"bytes": 116988,
+"fmt": "webp",
+"parts": 0,
+"tipo": "BackURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/15150593810764193083/72C0FA44FC4037C597BD588BB3E1CAD69D743AEB/"
+},
+"30524": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1674743174462721471/6AFBDB5F1800A6ABF8F321201BDBB57E6DE000C5/",
+"bytes": 104392,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/1674743174462721471/6AFBDB5F1800A6ABF8F321201BDBB57E6DE000C5/"
+},
+"30532": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/10129841922846050642/11671149E029AD956A5D4D97CC71F1B78CE9D1A5/",
+"bytes": 98280,
+"fmt": "png",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/10129841922846050642/11671149E029AD956A5D4D97CC71F1B78CE9D1A5/"
+},
+"30540": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1675864420940276292/D0690242953CEF0241E431D9164A9A769E5FB0C9/",
+"bytes": 92605,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/1675864420940276292/D0690242953CEF0241E431D9164A9A769E5FB0C9/"
+},
+"30548": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/12811589728186538638/FA25D370D87B409273E4BBC8FD674C1DCE9DCF7B/",
+"bytes": 86599,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageSecondaryURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/12811589728186538638/FA25D370D87B409273E4BBC8FD674C1DCE9DCF7B/"
+},
+"30552": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/14407430430478432884/EF814ADB7260441B44D17AD0D9A721DB45833573/",
+"bytes": 84534,
+"fmt": "png",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/14407430430478432884/EF814ADB7260441B44D17AD0D9A721DB45833573/"
+},
+"30558": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/12149867986627686319/E0DFC312F785EB48A846EE683F9AE62DD63A6F57/",
+"bytes": 82367,
+"fmt": "png",
+"parts": 0,
+"tipo": "FaceURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/12149867986627686319/E0DFC312F785EB48A846EE683F9AE62DD63A6F57/"
+},
+"30569": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/11361522156811716767/51505563D0E5140C812A885153781B8416885B4F/",
+"bytes": 72734,
+"fmt": "obj",
+"parts": 0,
+"tipo": "ColliderURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/11361522156811716767/51505563D0E5140C812A885153781B8416885B4F/"
+},
+"30580": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/18357788008846437457/670F4427D5A5B9C4A1F2B735EC234CDC821FC4DF/",
+"bytes": 69320,
+"fmt": "obj",
+"parts": 0,
+"tipo": "ColliderURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/18357788008846437457/670F4427D5A5B9C4A1F2B735EC234CDC821FC4DF/"
+},
+"30585": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/11928125399560354150/184D12EB8B0E2E9AC67ABCC5719D1A902642133B/",
+"bytes": 66162,
+"fmt": "webp",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/11928125399560354150/184D12EB8B0E2E9AC67ABCC5719D1A902642133B/"
+},
+"30594": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1484451438450493336/45B4EB5521F56E4B127190106D7EB3D96D9795ED/",
+"bytes": 63821,
+"fmt": "obj",
+"parts": 0,
+"tipo": "ColliderURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/1484451438450493336/45B4EB5521F56E4B127190106D7EB3D96D9795ED/"
+},
+"30600": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/15224246869634929367/9A2B7454113624DE4C4F86AA1FD8427EFD83C0FA/",
+"bytes": 60902,
+"fmt": "webp",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/15224246869634929367/9A2B7454113624DE4C4F86AA1FD8427EFD83C0FA/"
+},
+"30611": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/13170801583220905453/255D2ADEED390EF1CD06FBDD7670B5B564C7DECA/",
+"bytes": 54826,
+"fmt": "webp",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/13170801583220905453/255D2ADEED390EF1CD06FBDD7670B5B564C7DECA/"
+},
+"30613": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/15039312104842971693/F576CD6DB41BDBC988820CEE2C19C0A5A8BA55F5/",
+"bytes": 53950,
+"fmt": "webp",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/15039312104842971693/F576CD6DB41BDBC988820CEE2C19C0A5A8BA55F5/"
+},
+"30623": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/14221116480909066130/7E68ABA31FCFC51F1870D10423667C3012585698/",
+"bytes": 51004,
+"fmt": "webp",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/14221116480909066130/7E68ABA31FCFC51F1870D10423667C3012585698/"
+},
+"30634": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/15239974558612232226/E44A263E6CE724FCDB0B2D50DD7953B6FF03F028/",
+"bytes": 48090,
+"fmt": "webp",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/15239974558612232226/E44A263E6CE724FCDB0B2D50DD7953B6FF03F028/"
+},
+"30640": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/2035105196650245242/9588CD37FED74D5D22D0D4ED90C68F96E004935B/",
+"bytes": 47232,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/2035105196650245242/9588CD37FED74D5D22D0D4ED90C68F96E004935B/"
+},
+"30652": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/2035105196650252125/7C750F237A45E45D30FD149DC75BC8FE9F977F7A/",
+"bytes": 45163,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/2035105196650252125/7C750F237A45E45D30FD149DC75BC8FE9F977F7A/"
+},
+"30653": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/2035105196650255866/4F520BBA410C99C39240EDF0A5D344D62931E2CD/",
+"bytes": 45087,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/2035105196650255866/4F520BBA410C99C39240EDF0A5D344D62931E2CD/"
+},
+"30668": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/2023852627028982671/D6E73CAD0C9BB789A5169AD66B9BFB60CCE8A6C2/",
+"bytes": 40558,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/2023852627028982671/D6E73CAD0C9BB789A5169AD66B9BFB60CCE8A6C2/"
+},
+"30669": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/13533930226154786045/847385AF12B794B6D41D44BECD95BA7DCD390563/",
+"bytes": 40270,
+"fmt": "obj",
+"parts": 0,
+"tipo": "ColliderURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/13533930226154786045/847385AF12B794B6D41D44BECD95BA7DCD390563/"
+},
+"30684": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/16403052389472970811/417348AEF7D07556BF306F133AEE1FCF845BFDEC/",
+"bytes": 31931,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/16403052389472970811/417348AEF7D07556BF306F133AEE1FCF845BFDEC/"
+},
+"30690": {
+"url": "https://gist.githubusercontent.com/Langraff/5b5210c8ca33ac914a915619072b39e0/raw/db3616a7e7220f6c3bcf2417473cd755f81b63de/pt%2520trap%25201",
+"bytes": 29754,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://gist.githubusercontent.com/Langraff/5b5210c8ca33ac914a915619072b39e0/raw/db3616a7e7220f6c3bcf2417473cd755f81b63de/pt%2520trap%25201"
+},
+"30695": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/9945488395228674043/177739F2E29ECA9B5EB8D1C03593D41AC3D61CD4/",
+"bytes": 28945,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/9945488395228674043/177739F2E29ECA9B5EB8D1C03593D41AC3D61CD4/"
+},
+"30701": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/13761058962967118742/6F3A00DD356A7F87093BAA53B488C62B6550A38C/",
+"bytes": 28131,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/13761058962967118742/6F3A00DD356A7F87093BAA53B488C62B6550A38C/"
+},
+"30711": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/16879464771115311829/92FD9A31DF701FA755052F16FFC2B77FAC97113F/",
+"bytes": 27093,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/16879464771115311829/92FD9A31DF701FA755052F16FFC2B77FAC97113F/"
+},
+"30723": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1626318952222105362/10E9E82E20C0EEA2E58AFD50F8AF5CF2CC140B10/",
+"bytes": 25790,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/1626318952222105362/10E9E82E20C0EEA2E58AFD50F8AF5CF2CC140B10/"
+},
+"30726": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/9853997720246942774/6A6EFA7B7377D39A0282649DF035678DC85B5DA1/",
+"bytes": 25472,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/9853997720246942774/6A6EFA7B7377D39A0282649DF035678DC85B5DA1/"
+},
+"30740": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/16399290930890555419/EB65FE669AD62D4CEAE8AADB4BA2C87691A9C36F/",
+"bytes": 24254,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/16399290930890555419/EB65FE669AD62D4CEAE8AADB4BA2C87691A9C36F/"
+},
+"30743": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/17315242775941199100/98DE7544551B308FF2931DEA446FD9EDD93CF103/",
+"bytes": 23928,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/17315242775941199100/98DE7544551B308FF2931DEA446FD9EDD93CF103/"
+},
+"30754": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/10441700730326708145/B6D253C9C9122D44192091AFFE016459D492D3FB/",
+"bytes": 22249,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/10441700730326708145/B6D253C9C9122D44192091AFFE016459D492D3FB/"
+},
+"30762": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/16258574090805458196/EDB13F35113E5E5E0CF0371F1C62118909C2442A/",
+"bytes": 21545,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/16258574090805458196/EDB13F35113E5E5E0CF0371F1C62118909C2442A/"
+},
+"30766": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/16277335046009663357/3EA844CCF9609BF787C77D40144C0A5C2E93C43F/",
+"bytes": 21085,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/16277335046009663357/3EA844CCF9609BF787C77D40144C0A5C2E93C43F/"
+},
+"30779": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/12437892484971825226/257A0E4F729CEF8C1D259FA1A9F83CA7D19FD44A/",
+"bytes": 19201,
+"fmt": "obj",
+"parts": 0,
+"tipo": "ColliderURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/12437892484971825226/257A0E4F729CEF8C1D259FA1A9F83CA7D19FD44A/"
+},
+"30783": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/84845043863281502/02429A94AA4D5E20929B004653E947F98DC60921/",
+"bytes": 18348,
+"fmt": "jpg",
+"parts": 0,
+"tipo": "DiffuseURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/84845043863281502/02429A94AA4D5E20929B004653E947F98DC60921/"
+},
+"30794": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/13452547071002326686/A5A8312740867EB44DE818EBBC13B0DC3E7CBEB9/",
+"bytes": 17473,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/13452547071002326686/A5A8312740867EB44DE818EBBC13B0DC3E7CBEB9/"
+},
+"30798": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/12982179108073848599/427366A0FB3FB53D4EF8B1F1D6941BC4EE6177A3/",
+"bytes": 17160,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/12982179108073848599/427366A0FB3FB53D4EF8B1F1D6941BC4EE6177A3/"
+},
+"30812": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/11960703938893309582/602FBB02F89F746A0E6B478A8F4F962187F11DD6/",
+"bytes": 13682,
+"fmt": "png",
+"parts": 0,
+"tipo": "ImageURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/11960703938893309582/602FBB02F89F746A0E6B478A8F4F962187F11DD6/"
+},
+"30814": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/2307598439221861819/FDA6AC40E9FF7ED514928BEFD2472EE2D84EA45C/",
+"bytes": 13679,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/2307598439221861819/FDA6AC40E9FF7ED514928BEFD2472EE2D84EA45C/"
+},
+"30828": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/2307598439221887744/FB766D02A9DD5286C9F99DA93ECFC7788F3F69E9/",
+"bytes": 10204,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/2307598439221887744/FB766D02A9DD5286C9F99DA93ECFC7788F3F69E9/"
+},
+"30831": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/84846159839729745/F66029CA4C7183BADB1CDC493C7C3132A54E133F/",
+"bytes": 9996,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/84846159839729745/F66029CA4C7183BADB1CDC493C7C3132A54E133F/"
+},
+"30842": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/1663475995186909916/C9885DE06B572F7136D4F9A42C4B28990D352E7F/",
+"bytes": 7314,
+"fmt": "unity3d",
+"parts": 0,
+"tipo": "AssetbundleURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/1663475995186909916/C9885DE06B572F7136D4F9A42C4B28990D352E7F/"
+},
+"30847": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/9763974082696939846/772E449A97DE54734FFEB4B23B3907C2B6DB0FD5/",
+"bytes": 7129,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/9763974082696939846/772E449A97DE54734FFEB4B23B3907C2B6DB0FD5/"
+},
+"30859": {
+"url": "https://drive.google.com/uc?export=download&id=0BwpXdiEgZ5GzNUhVRjlaZzRDUms",
+"bytes": 4549,
+"fmt": "obj",
+"parts": 0,
+"tipo": "ColliderURL",
+"fetched_from": "https://drive.google.com/uc?export=download&id=0BwpXdiEgZ5GzNUhVRjlaZzRDUms"
+},
+"30867": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/17497752660974644667/65F848A8C6BCDE34EE8B302ECCA0644026F749A0/",
+"bytes": 3586,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/17497752660974644667/65F848A8C6BCDE34EE8B302ECCA0644026F749A0/"
+},
+"30869": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/14761458931288541214/C99F51C7B9E198517E95F1597F310ED338FBD45D/",
+"bytes": 3548,
+"fmt": "obj",
+"parts": 0,
+"tipo": "ColliderURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/14761458931288541214/C99F51C7B9E198517E95F1597F310ED338FBD45D/"
+},
+"30877": {
+"url": "https://drive.google.com/uc?export=download&id=0BwpXdiEgZ5GzeGNBY2oxR1NweTQ",
+"bytes": 3337,
+"fmt": "obj",
+"parts": 0,
+"tipo": "ColliderURL",
+"fetched_from": "https://drive.google.com/uc?export=download&id=0BwpXdiEgZ5GzeGNBY2oxR1NweTQ"
+},
+"30891": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/12948088169957996281/04B16F11CA234AA2A3A1626A0F6E201727791788/",
+"bytes": 1490,
+"fmt": "obj",
+"parts": 0,
+"tipo": "MeshURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/12948088169957996281/04B16F11CA234AA2A3A1626A0F6E201727791788/"
+},
+"30894": {
+"url": "https://steamusercontent-a.akamaihd.net/ugc/937194506248553405/A3204CC0B60259F71CA38DBC0AAD1434BFAB6952/",
+"bytes": 1140,
+"fmt": "obj",
+"parts": 0,
+"tipo": "ColliderURL",
+"fetched_from": "https://steamusercontent-a.akamaihd.net/ugc/937194506248553405/A3204CC0B60259F71CA38DBC0AAD1434BFAB6952/"
+}
+}
